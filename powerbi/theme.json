@@ -1,0 +1,32 @@
+{
+  "name": "SME Banking Intelligence – Navy Teal",
+  "dataColors": ["#2F6BC0", "#0FA3A3", "#A3ADBD", "#8253D6"],
+  "foreground": "#0B1F3A",
+  "foregroundNeutralSecondary": "#44546A",
+  "foregroundNeutralTertiary": "#6B7785",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F6FA",
+  "backgroundNeutral": "#E3E8EF",
+  "tableAccent": "#0FA3A3",
+  "good": "#0F7B5F",
+  "neutral": "#7A5A00",
+  "bad": "#B42318",
+  "maximum": "#0B1F3A",
+  "center": "#A3ADBD",
+  "minimum": "#E0F4F4",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0B1F3A"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#0B1F3A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#44546A"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#0B1F3A"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "background": [{"color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#E3E8EF"}}, "radius": 10}],
+      "title": [{"show": true, "fontColor": {"solid": {"color": "#0B1F3A"}}, "fontSize": 12}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F4F6FA"}}, "transparency": 0}]}}
+  },
+  "_usage_note": "Purple #8253D6 is reserved for HYPOTHETICAL scenario visuals and is never placed next to navy #2F6BC0 in the same visual (palette validator: adjacent pairs pass; navy-purple fails all-pairs CVD)."
+}

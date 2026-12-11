@@ -1,0 +1,5 @@
+# CV bullet (accurate, public-data only)
+
+**EN:** Built an independent, public-data SME payments case study for Birbank Business. It includes a reproducible Python ETL over SSC, CBAR and Kapital Bank consolidated IFRS sources (SHA-256 manifest, cell-level lineage), a SQLite star schema with 26 automated SQL tests, a 36-month AZN merchant feasibility model with formula QA and sensitivity analysis, an offline dashboard with a Power BI M/DAX pack, and a controlled reconciliation pilot design. No internal bank data was used; bank-level metrics are kept as explicit unknowns.
+
+**AZ:** Birbank Biznes üçün yalnız ictimai məlumatlara əsaslanan müstəqil KOB ödənişləri keys-tədqiqatı hazırladım. Layihəyə ARDSK, AMB və Kapital Bank konsolidə IFRS mənbələri üzrə təkrarlana bilən Python ETL (SHA-256 manifest, xana səviyyəsində mənşə izi), 26 avtomatik SQL testi olan SQLite ulduz sxemi, formul yoxlaması və həssaslıq təhlili olan 36 aylıq AZN tacir modeli, oflayn dashboard və Power BI M/DAX paketi, həmçinin müqayisə qruplu üzləşdirmə pilotunun dizaynı daxildir. Daxili bank məlumatı istifadə olunmayıb; bank səviyyəli göstəricilər açıq şəkildə naməlum kimi saxlanılıb.

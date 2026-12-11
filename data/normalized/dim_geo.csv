@@ -1,0 +1,82 @@
+geo_code,name_az,name_en,geo_level,parent_geo_code,source_row
+AZ,Ölkə üzrə cəmi,Total by country,country,,7
+G008,Bakı şəhəri-cəmi,Baku city-total,economic_region,AZ,8
+G009,Naxçıvan Muxtar Respublikası-cəmi,Nakhchivan Autonomous Republic-total,economic_region,AZ,9
+G010,Abşeron-Xızı iqtisadi rayonu-cəmi,Absheron-Khizi economic region-total,economic_region,AZ,10
+G011,Sumqayıt şəhəri,Sumgayit city,district,G010,11
+G012,Abşeron rayonu,Absheron district,district,G010,12
+G013,Xızı rayonu,Khizi district,district,G010,13
+G014,Dağlıq Şirvan iqtisadi rayonu-cəmi,Daghlig-Shirvan economic region-total,economic_region,AZ,14
+G015,Ağsu rayonu,Aghsu district,district,G014,15
+G016,İsmayıllı rayonu,Ismayilli district,district,G014,16
+G017,Qobustan rayonu,Gobustan district,district,G014,17
+G018,Şamaxı rayonu,Shamakhi district,district,G014,18
+G019,Gəncə-Daşkəsən iqtisadi rayonu-cəmi,Ganja-Dashkasan economic region-total,economic_region,AZ,19
+G020,Gəncə şəhəri,Ganja city,district,G019,20
+G021,Naftalan şəhəri,Naftalan city,district,G019,21
+G022,Daşkəsən rayonu,Dashkasan district,district,G019,22
+G023,Goranboy rayonu,Goranboy district,district,G019,23
+G024,Göygöl rayonu,Goygol district,district,G019,24
+G025,Samux rayonu,Samukh district,district,G019,25
+G026,Qarabağ iqtisadi rayonu-cəmi,Karabakh economic region-total,economic_region,AZ,26
+G027,Xankəndi şəhəri,Khankandi city,district,G026,27
+G028,Ağcabədi rayonu,Aghjabadi district,district,G026,28
+G029,Ağdam rayonu,Aghdam district,district,G026,29
+G030,Ağdərə rayonu,Aghdere district,district,G026,30
+G031,Bərdə rayonu,Barda district,district,G026,31
+G032,Füzuli rayonu,Fuzuli district,district,G026,32
+G033,Xocalı rayonu,Khojaly district,district,G026,33
+G034,Xocavənd rayonu,Khojavand district,district,G026,34
+G035,Şuşa rayonu,Shusha district,district,G026,35
+G036,Tərtər rayonu,Tartar district,district,G026,36
+G037,Qazax-Tovuz iqtisadi rayonu-cəmi,Gazakh-Tovuz economic region-total,economic_region,AZ,37
+G038,Ağstafa rayonu,Aghstafa district,district,G037,38
+G039,Gədəbəy rayonu,Gadabay district,district,G037,39
+G040,Qazax rayonu,Gazakh district,district,G037,40
+G041,Şəmkir rayonu,Shamkir district,district,G037,41
+G042,Tovuz rayonu,Tovuz district,district,G037,42
+G043,Quba-Xaçmaz iqtisadi rayonu-cəmi,Guba-Khachmaz economic region-total,economic_region,AZ,43
+G044,Xaçmaz rayonu,Khachmaz district,district,G043,44
+G045,Quba rayonu,Guba district,district,G043,45
+G046,Qusar rayonu,Gusar district,district,G043,46
+G047,Siyəzən rayonu,Siyazan district,district,G043,47
+G048,Şabran rayonu,Shabran district,district,G043,48
+G049,Lənkəran-Astara iqtisadi rayonu-cəmi,Lankaran-Astara economic region-total,economic_region,AZ,49
+G050,Astara rayonu,Astara district,district,G049,50
+G051,Cəlilabad rayonu,Jalilabad district,district,G049,51
+G052,Lerik rayonu,Lerik district,district,G049,52
+G053,Lənkəran rayonu,Lankaran district,district,G049,53
+G054,Masallı rayonu,Masalli district,district,G049,54
+G055,Yardımlı rayonu,Yardimli district,district,G049,55
+G056,Mərkəzi Aran iqtisadi rayonu-cəmi,Central Aran economic region-total,economic_region,AZ,56
+G057,Mingəçevir şəhəri,Mingachevir city,district,G056,57
+G058,Ağdaş rayonu,Agdash district,district,G056,58
+G059,Göyçay rayonu,Goychay district,district,G056,59
+G060,Kürdəmir rayonu,Kurdamir district,district,G056,60
+G061,Ucar rayonu,Ujar district,district,G056,61
+G062,Yevlax rayonu,Yevlakh district,district,G056,62
+G063,Zərdab rayonu,Zardab district,district,G056,63
+G064,Mil-Muğan iqtisadi rayonu-cəmi,Mil-Mughan economic region-total,economic_region,AZ,64
+G065,Beyləqan rayonu,Beylagan district,district,G064,65
+G066,İmişli rayonu,Imishli district,district,G064,66
+G067,Saatlı rayonu,Saatli district,district,G064,67
+G068,Sabirabad rayonu,Sabirabad district,district,G064,68
+G069,Şəki-Zaqatala iqtisadi rayonu-cəmi,Shaki-Zaqatala economic region-total,economic_region,AZ,69
+G070,Balakən rayonu,Balakan district,district,G069,70
+G071,Qax rayonu,Gakh district,district,G069,71
+G072,Qəbələ rayonu,Gabala district,district,G069,72
+G073,Oğuz rayonu,Oghuz district,district,G069,73
+G074,Şəki rayonu,Shaki district,district,G069,74
+G075,Zaqatala rayonu,Zagatala district,district,G069,75
+G076,Şərqi Zəngəzur iqtisadi rayonu-cəmi,Eastern Zangazur economic region-total,economic_region,AZ,76
+G077,Cəbrayıl rayonu,Jabrayil district,district,G076,77
+G078,Kəlbəcər rayonu,Kalbajar district,district,G076,78
+G079,Qubadlı rayonu,Gubadli district,district,G076,79
+G080,Laçın rayonu,Lachin district,district,G076,80
+G081,Zəngilan rayonu,Zangilan district,district,G076,81
+G082,Şirvan-Salyan iqtisadi rayonu-cəmi,Shirvan-Salyan economic region-total,economic_region,AZ,82
+G083,Şirvan şəhəri,Shirvan city,district,G082,83
+G084,Biləsuvar rayonu,Bilasuvar district,district,G082,84
+G085,Hacıqabul rayonu,Hajigabul district,district,G082,85
+G086,Neftçala rayonu,Neftchala district,district,G082,86
+G087,Salyan rayonu,Salyan district,district,G082,87

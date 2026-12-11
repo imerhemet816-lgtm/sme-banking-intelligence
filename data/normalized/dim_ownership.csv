@@ -1,0 +1,7 @@
+ownership_code,name_en,parent_ownership_code
+ALL,All ownership,
+state,State,ALL
+non_state,Non-state,ALL
+private,Private,non_state
+foreign,Foreign,non_state
+joint,Joint,non_state

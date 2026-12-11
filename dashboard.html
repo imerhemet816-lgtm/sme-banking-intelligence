@@ -43,7 +43,7 @@ footer{font-size:11.5px;color:var(--muted);padding:0 28px 30px;max-width:1360px;
 <body data-palette="#2F6BC0,#0FA3A3,#8253D6">
 <header>
   <h1>SME Banking Intelligence | Birbank Business – SME məhsul performansı və maliyyə əsaslandırması</h1>
-  <p>Müstəqil keys-tədqiqat (vakansiya 8137) · Kapital Bank tərəfindən təsdiqlənməyib · Milli məlumat: ARDSK 2023–2024, AMB 2026-10-dək · Bank səviyyəli göstəricilər (adoption, TPV, gəlir, mənfəət) <b>naməlumdur</b></p>
+  <p>Müstəqil analitik araşdırma · Kapital Bank tərəfindən təsdiqlənməyib · Milli məlumat: ARDSK 2023–2024, AMB 2026-10-dək · Bank səviyyəli göstəricilər (adoption, TPV, gəlir, mənfəət) <b>naməlumdur</b></p>
   <nav role="tablist" id="nav"></nav>
 </header>
 <main>
@@ -58,6 +58,7 @@ footer{font-size:11.5px;color:var(--muted);padding:0 28px 30px;max-width:1360px;
 
   <section class="page" id="p1">
     <div class="grid g4" id="kpi1"></div>
+    <div class="grid g4" id="kpiOverview" style="margin-top:12px"></div>
     <div class="grid g2" style="margin-top:16px">
       <div class="card"><h3>Seqment üzrə illik artım, 2024 vs 2023</h3><p class="sub">Aktiv subyektlərin sayı, % dəyişmə · <span class="tag t-der">Törəmə</span></p><div id="c_yoy"></div>
         <div class="cap">Mənbə: ARDSK, 002.xls (Sheet1!B5:G8). Kiçik və orta subyektlər yalnız hüquqi şəxslərdir (fərdi sahibkar sütunu "-" = tətbiq olunmur, 0 kimi götürülməyib).</div></div>
@@ -120,7 +121,7 @@ footer{font-size:11.5px;color:var(--muted);padding:0 28px 30px;max-width:1360px;
     <div class="note unk"><b>Naməlum (daxili məlumat tələb olunur):</b> Birbank Business merçant sayı və aktivliyi, TPV, MDR gəliri, interçeync xərci, məhsul mənfəətliliyi. Kapital Bankın IFRS 8 seqmentləri Korporativ / Pərakəndə / Xəzinə / Ekosistemdir – KOS seqmenti açıqlanmır.</div>
     <div class="grid g2">
       <div class="card"><h3>Müqayisəli rəqib matrisi</h3><p class="sub">İctimai səhifələr, 2026-12-11 · <span class="tag t-nat">Səhifə mətni</span> <span class="tag t-man">Əl ilə yoxlanılıb</span></p><div id="c_matrix" style="max-height:440px;overflow:auto"></div>
-        <div class="cap">Mənbələr: birbank.business/hesab-xidmetleri/tarif-paketleri; kampaniya.pashabank.az; alb-sme.pashabank.az; ABB səhifələri konteynerə HTTP 403 qaytardı – ABB dəyərləri istifadəçinin brauzerdə əl ilə yoxlamasıdır. ABB 1.65% korporativ fiziki POS ("Digər" sətri) şərtidir, mobil POS və ya universal dərəcə deyil.</div></div>
+        <div class="cap">Mənbələr: birbank.business/hesab-xidmetleri/tarif-paketleri; kampaniya.pashabank.az; alb-sme.pashabank.az; ABB səhifələri konteynerə HTTP 403 qaytardı – ABB göstəriciləri 11.12.2026 tarixində rəsmi səhifələrin mətni üzrə yoxlanılıb. ABB 1.65% korporativ fiziki POS ("Digər" sətri) şərtidir, mobil POS və ya universal dərəcə deyil.</div></div>
       <div>
         <div class="card"><h3>Kapital Bank Qrupu: komissiya gəliri strukturu</h3><p class="sub">min AZN · <span class="tag t-cons">Konsolidə fakt</span></p><div id="c_fee"></div>
           <div class="cap">Mənbə: 2025 konsolidə IFRS hesabatı, Qeyd 22 (PDF s. 53). Plastik kart xidmətləri gəliri 2025-də komissiya gəlirinin 59.7%-i. Qrup səviyyəsidir; Birbank Business və ya merçant məhsulu üzrə deyil.</div></div>
@@ -208,6 +209,15 @@ const DRAW={
    {l:'Mikro subyektlərin payı',tag:'t-der',tn:'Törəmə',v:sh(seg.find(r=>r.size_class==='micro').share_of_total),d:'410 913 / 424 437',c:'v_sme_segment_share'},
    {l:'Fərdi sahibkarlar',tag:'t-nat',tn:'Milli fakt',v:fmt(ie.count_2024),d:pct(ie.yoy_pct)+' illik; MKOS-un '+sh(ie.count_2024/t.count_2024),c:'ARDSK 002.xls, Sheet1!G5'},
    {l:'Kiçik subyektlər',tag:'t-nat',tn:'Milli fakt',v:fmt(sm.count_2024),d:pct(sm.yoy_pct)+' – ən sürətli artan seqment',c:'ARDSK 002.xls, Sheet1!F7'}]);
+  const pos=ytd('dom_noncash_pos_amt'), transactions=ytd('dom_noncash_pos_cnt');
+  const group=D.kapital_fee.find(r=>r.fiscal_year===2025);
+  const period=`${pos.current_year}-01–${D.latest_month}`;
+  kpi('kpiOverview',[
+   {l:'Nağdsız POS həcmi',tag:'t-nat',tn:'Milli fakt',v:fmt(pos.current_value/1000,2)+' mlrd AZN',d:period+' · '+pct(pos.yoy_pct),c:'AMB 4.5 Q · emitent tərəfi'},
+   {l:'Nağdsız POS əməliyyatları',tag:'t-nat',tn:'Milli fakt',v:fmt(transactions.current_value/1000,1)+' mln',d:period+' · '+pct(transactions.yoy_pct),c:'AMB 4.5 P · emitent tərəfi'},
+   {l:'Kart xidmətlərinin komissiya gəlirində payı',tag:'t-cons',tn:'Konsolidə fakt',v:sh(group.card_share_of_fee_income),d:'Kapital Bank Qrupu · 2025',c:'Konsolidə IFRS, s. 8 və 53'},
+   {l:'Birbank Biznes məhsul göstəriciləri',tag:'t-unk',tn:'Naməlum',v:'Məlumat tələb olunur',d:'Aktiv tacir sayı, TPV, gəlir və marja',c:'Səlahiyyətli daxili məlumat tələb olunur'}
+  ]);
   const lab={micro:'Mikro',small:'Kiçik',medium:'Orta',total:'Cəmi'};
   const rows=[['total','all','Cəmi MKOS'],['micro','all','Mikro'],['small','all','Kiçik'],['medium','all','Orta'],['micro','individual_entrepreneur','Mikro – fərdi sahibkar'],['micro','legal_person','Mikro – hüquqi şəxs']].map(([s,l,n])=>{const r=yo(s,l);return {label:n,value:r.yoy_pct,tip:`2023: ${fmt(r.count_2023)}<br>2024: ${fmt(r.count_2024)}<br>Δ ${fmt(r.yoy_abs)} (${pct(r.yoy_pct)})`}});
   barH('c_yoy',{rows,vfmt:v=>pct(v),color:C.navy,lab:170});

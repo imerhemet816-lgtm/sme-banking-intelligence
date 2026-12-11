@@ -1,0 +1,103 @@
+// DAX measures – SME Banking Intelligence
+// Fact classes are explicit in names: (NF) national fact, (CF) consolidated fact, (DER) derived, (HYP) hypothetical.
+
+// ---------- SSC (stock of active entities; leaf rows only to avoid subtotal double counting)
+Active MSMEs (NF) =
+CALCULATE ( SUM ( fact_sme_size_legal[entity_count] ),
+    fact_sme_size_legal[size_class] = "total", fact_sme_size_legal[legal_form] = "all" )
+
+Segment Count (NF) =
+CALCULATE ( SUM ( fact_sme_size_legal[entity_count] ),
+    fact_sme_size_legal[legal_form] = "all", fact_sme_size_legal[size_class] <> "total" )
+
+Segment Share (DER) =
+DIVIDE ( [Segment Count (NF)], CALCULATE ( [Active MSMEs (NF)], ALL ( dim_size_class ) ) )
+
+Segment Count PY (NF) =
+CALCULATE ( [Segment Count (NF)], fact_sme_size_legal[year] = MAX ( fact_sme_size_legal[year] ) - 1 )
+
+Segment YoY % (DER) =
+VAR cur = CALCULATE ( [Segment Count (NF)], fact_sme_size_legal[year] = 2024 )
+VAR prv = CALCULATE ( [Segment Count (NF)], fact_sme_size_legal[year] = 2023 )
+RETURN DIVIDE ( cur - prv, prv )
+
+Region Count (NF) =
+CALCULATE ( SUM ( fact_sme_region[entity_count] ),
+    dim_geo[geo_level] = "economic_region", fact_sme_region[size_class] = "total" )
+
+Region Share (DER) =
+DIVIDE ( [Region Count (NF)],
+    CALCULATE ( SUM ( fact_sme_region[entity_count] ), dim_geo[geo_code] = "AZ", fact_sme_region[size_class] = "total", ALL ( dim_geo ) ) )
+
+Region YoY % (DER) =
+VAR cur = CALCULATE ( [Region Count (NF)], fact_sme_region[year] = 2024 )
+VAR prv = CALCULATE ( [Region Count (NF)], fact_sme_region[year] = 2023 )
+RETURN DIVIDE ( cur - prv, prv )
+
+Activity Count (NF) =
+CALCULATE ( SUM ( fact_sme_activity[entity_count] ),
+    dim_activity[activity_level] = "section", fact_sme_activity[ownership_code] = "ALL", fact_sme_activity[size_class] = "total" )
+
+Activity Share (DER) =
+DIVIDE ( [Activity Count (NF)],
+    CALCULATE ( SUM ( fact_sme_activity[entity_count] ), dim_activity[activity_code] = "ALL",
+        fact_sme_activity[ownership_code] = "ALL", fact_sme_activity[size_class] = "total", ALL ( dim_activity ) ) )
+
+// ---------- CBAR (aggregation follows dim_metric[measure_type])
+Metric Value (NF) =
+VAR mt = SELECTEDVALUE ( dim_metric[measure_type] )
+RETURN SWITCH ( mt,
+    "flow",  SUM ( fact_payment_indicator[value] ),
+    "stock", CALCULATE ( SUM ( fact_payment_indicator[value] ), LASTDATE ( dim_date[month_start] ) ),
+    "ratio", IF ( HASONEVALUE ( dim_date[period] ), SUM ( fact_payment_indicator[value] ) ),   // ratios never summed
+    BLANK () )
+
+POS Non-cash Amount mln (NF) =
+CALCULATE ( SUM ( fact_payment_indicator[value] ), fact_payment_indicator[metric_code] = "dom_noncash_pos_amt" )
+
+POS Non-cash Count k (NF) =
+CALCULATE ( SUM ( fact_payment_indicator[value] ), fact_payment_indicator[metric_code] = "dom_noncash_pos_cnt" )
+
+Issuing POS Avg Ticket AZN (DER) =
+DIVIDE ( [POS Non-cash Amount mln (NF)] * 1000, [POS Non-cash Count k (NF)] )
+
+Contactless Share of POS (DER) =
+DIVIDE ( CALCULATE ( SUM ( fact_payment_indicator[value] ), fact_payment_indicator[metric_code] = "dom_noncash_pos_contactless_amt" ),
+    [POS Non-cash Amount mln (NF)] )
+
+E-commerce Amount mln (NF) =
+CALCULATE ( SUM ( fact_payment_indicator[value] ),
+    fact_payment_indicator[metric_code] IN { "ecom_goods_amt", "ecom_services_amt" } )   // card-to-card excluded
+
+Latest Month = CALCULATE ( MAX ( dim_date[month_start] ), fact_payment_indicator[source_id] = "CBAR_4_5", ALL ( dim_date ) )
+
+YTD Flow (NF) =
+VAR lm = [Latest Month]
+RETURN CALCULATE ( SUM ( fact_payment_indicator[value] ),
+    dim_metric[measure_type] = "flow",
+    dim_date[year] = YEAR ( lm ), dim_date[month] <= MONTH ( lm ), ALL ( dim_date ) )
+
+YTD Flow PY (NF) =
+VAR lm = [Latest Month]
+RETURN CALCULATE ( SUM ( fact_payment_indicator[value] ),
+    dim_metric[measure_type] = "flow",
+    dim_date[year] = YEAR ( lm ) - 1, dim_date[month] <= MONTH ( lm ), ALL ( dim_date ) )
+
+YTD YoY % (DER) = DIVIDE ( [YTD Flow (NF)] - [YTD Flow PY (NF)], [YTD Flow PY (NF)] )
+
+Stock YoY % (DER) =
+VAR lm = [Latest Month]
+VAR cur = CALCULATE ( SUM ( fact_payment_indicator[value] ), dim_metric[measure_type] = "stock", dim_date[month_start] = lm, ALL ( dim_date ) )
+VAR prv = CALCULATE ( SUM ( fact_payment_indicator[value] ), dim_metric[measure_type] = "stock", dim_date[month_start] = EDATE ( lm, -12 ), ALL ( dim_date ) )
+RETURN DIVIDE ( cur - prv, prv )
+
+// ---------- Kapital Bank Group (consolidated, thousand AZN) – not product level
+Kapital Fee Income (CF) = CALCULATE ( SUM ( fact_kapital_ifrs[value_thousand_azn] ), fact_kapital_ifrs[line_code] = "fee_commission_income", fact_kapital_ifrs[segment] = "Group" )
+Kapital Card Fee Income (CF) = CALCULATE ( SUM ( fact_kapital_ifrs[value_thousand_azn] ), fact_kapital_ifrs[line_code] = "fci_plastic_cards", fact_kapital_ifrs[segment] = "Group" )
+Card Share of Fee Income (DER) = DIVIDE ( [Kapital Card Fee Income (CF)], [Kapital Fee Income (CF)] )
+
+// ---------- Unknowns (explicit blanks until authorized internal data is loaded into int_* tables)
+Birbank Active Merchants (UNKNOWN) = BLANK ()
+Birbank TPV AZN (UNKNOWN) = BLANK ()
+Birbank Net Acquiring Revenue AZN (UNKNOWN) = BLANK ()
+Unknown Label = "Naməlum – səlahiyyətli daxili məlumat tələb olunur"

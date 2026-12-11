@@ -1,0 +1,67 @@
+source_id,scope,fiscal_year,line_code,segment,value_thousand_azn,statement,source_location,note
+KB_IFRS_2025_CONS,consolidated (Group),2025,net_interest_income,Group,797432.0,Consolidated statement of profit or loss,PDF page 8; line 'Net interest income',FY
+KB_IFRS_2025_CONS,consolidated (Group),2024,net_interest_income,Group,661503.0,Consolidated statement of profit or loss,PDF page 8; line 'Net interest income',FY
+KB_IFRS_2025_CONS,consolidated (Group),2025,fee_commission_income,Group,572404.0,Consolidated statement of profit or loss,PDF page 8; line 'Fee and commission income',FY
+KB_IFRS_2025_CONS,consolidated (Group),2024,fee_commission_income,Group,504411.0,Consolidated statement of profit or loss,PDF page 8; line 'Fee and commission income',FY
+KB_IFRS_2025_CONS,consolidated (Group),2025,fee_commission_expense,Group,-253380.0,Consolidated statement of profit or loss,PDF page 8; line 'Fee and commission expense',FY
+KB_IFRS_2025_CONS,consolidated (Group),2024,fee_commission_expense,Group,-247205.0,Consolidated statement of profit or loss,PDF page 8; line 'Fee and commission expense',FY
+KB_IFRS_2025_CONS,consolidated (Group),2025,net_fee_commission_income,Group,319024.0,Consolidated statement of profit or loss,PDF page 8; line 'Net fee and commission income',FY
+KB_IFRS_2025_CONS,consolidated (Group),2024,net_fee_commission_income,Group,257206.0,Consolidated statement of profit or loss,PDF page 8; line 'Net fee and commission income',FY
+KB_IFRS_2025_CONS,consolidated (Group),2025,profit_before_tax,Group,356976.0,Consolidated statement of profit or loss,PDF page 8; line 'Profit before income tax expense',FY
+KB_IFRS_2025_CONS,consolidated (Group),2024,profit_before_tax,Group,311806.0,Consolidated statement of profit or loss,PDF page 8; line 'Profit before income tax expense',FY
+KB_IFRS_2025_CONS,consolidated (Group),2025,profit_for_year,Group,274560.0,Consolidated statement of profit or loss,PDF page 8; line 'Profit for the year',FY
+KB_IFRS_2025_CONS,consolidated (Group),2024,profit_for_year,Group,239182.0,Consolidated statement of profit or loss,PDF page 8; line 'Profit for the year',FY
+KB_IFRS_2025_CONS,consolidated (Group),2025,fci_plastic_cards,Group,341714.0,Note 22 Net fee and commission income,PDF page 53; line 'Servicing plastic card operations',FY; income line
+KB_IFRS_2025_CONS,consolidated (Group),2024,fci_plastic_cards,Group,295522.0,Note 22 Net fee and commission income,PDF page 53; line 'Servicing plastic card operations',FY; income line
+KB_IFRS_2025_CONS,consolidated (Group),2025,fci_settlement,Group,107395.0,Note 22 Net fee and commission income,PDF page 53; line 'Settlement operations',FY; income line
+KB_IFRS_2025_CONS,consolidated (Group),2024,fci_settlement,Group,89665.0,Note 22 Net fee and commission income,PDF page 53; line 'Settlement operations',FY; income line
+KB_IFRS_2025_CONS,consolidated (Group),2025,fce_plastic_cards,Group,-181114.0,Note 22 Net fee and commission income,PDF page 53; line 'Servicing plastic card operations',FY; expense line
+KB_IFRS_2025_CONS,consolidated (Group),2024,fce_plastic_cards,Group,-185422.0,Note 22 Net fee and commission income,PDF page 53; line 'Servicing plastic card operations',FY; expense line
+KB_IFRS_2025_CONS,consolidated (Group),2025,ooi_banking_package_fees,Group,9923.0,Note 23 Other operating income,PDF page 53; line 'Annual subscription fee for banking packages',"FY; Group-wide, not SME-specific"
+KB_IFRS_2025_CONS,consolidated (Group),2024,ooi_banking_package_fees,Group,7347.0,Note 23 Other operating income,PDF page 53; line 'Annual subscription fee for banking packages',"FY; Group-wide, not SME-specific"
+KB_IFRS_2025_CONS,consolidated (Group),2025,gross_loans_individual_entrepreneurs,Group,635222.0,Note 9 Loans to customers,PDF page 29; line 'Individual entrepreneurs',"31 Dec; amortised cost, gross"
+KB_IFRS_2025_CONS,consolidated (Group),2024,gross_loans_individual_entrepreneurs,Group,570097.0,Note 9 Loans to customers,PDF page 29; line 'Individual entrepreneurs',"31 Dec; amortised cost, gross"
+KB_IFRS_2025_CONS,consolidated (Group),2025,gross_loans_corporate,Group,665534.0,Note 9 Loans to customers,PDF page 29; line 'Corporate loans',"31 Dec; amortised cost, gross"
+KB_IFRS_2025_CONS,consolidated (Group),2024,gross_loans_corporate,Group,678863.0,Note 9 Loans to customers,PDF page 29; line 'Corporate loans',"31 Dec; amortised cost, gross"
+KB_IFRS_2025_CONS,consolidated (Group),2025,loans_to_customers_total,Group,5096511.0,Note 9 Loans to customers,PDF page 29; line 'Loans to customers',31 Dec; amortised cost net + FVTPL
+KB_IFRS_2025_CONS,consolidated (Group),2024,loans_to_customers_total,Group,4992830.0,Note 9 Loans to customers,PDF page 29; line 'Loans to customers',31 Dec; amortised cost net + FVTPL
+KB_IFRS_2025_CONS,consolidated (Group),2025,due_to_customers_legal_current,Group,4419021.0,Note: Amounts due to customers,PDF page 47; line 'Current accounts',31 Dec; legal entities current accounts
+KB_IFRS_2025_CONS,consolidated (Group),2024,due_to_customers_legal_current,Group,4987056.0,Note: Amounts due to customers,PDF page 47; line 'Current accounts',31 Dec; legal entities current accounts
+KB_IFRS_2025_CONS,consolidated (Group),2025,due_to_customers_total,Group,8250285.0,Note: Amounts due to customers,PDF page 47; line 'Amounts due to customers',31 Dec
+KB_IFRS_2025_CONS,consolidated (Group),2024,due_to_customers_total,Group,8977152.0,Note: Amounts due to customers,PDF page 47; line 'Amounts due to customers',31 Dec
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_fee_commission_income,Corporate,135750.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_fee_commission_income,Corporate,124010.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_fee_commission_income,Retail,362537.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_fee_commission_income,Retail,316203.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_fee_commission_income,Treasury,2224.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_fee_commission_income,Treasury,1955.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_fee_commission_income,Ecosystem,71893.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_fee_commission_income,Ecosystem,62243.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_fee_commission_income,Unallocated,0.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_fee_commission_income,Unallocated,0.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_fee_commission_income,Total,572404.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_fee_commission_income,Total,504411.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Fee and commission income',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_net_profit,Corporate,35197.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_net_profit,Corporate,86247.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_net_profit,Retail,547691.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_net_profit,Retail,431401.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_net_profit,Treasury,100538.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_net_profit,Treasury,72351.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_net_profit,Ecosystem,-86782.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_net_profit,Ecosystem,-66373.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_net_profit,Unallocated,-322084.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_net_profit,Unallocated,-284444.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_net_profit,Total,274560.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_net_profit,Total,239182.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Net profit/(loss) for the year',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_assets,Corporate,1031714.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_assets,Corporate,1089918.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_assets,Retail,4199611.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_assets,Retail,4080518.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_assets,Treasury,5703084.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_assets,Treasury,5949105.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_assets,Ecosystem,341334.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_assets,Ecosystem,266369.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_assets,Unallocated,297758.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_assets,Unallocated,262166.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2025,segment_assets,Total,11573501.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed
+KB_IFRS_2025_CONS,consolidated (Group),2024,segment_assets,Total,11648076.0,Note 5 Segment reporting (IFRS 8),PDF page 24; line 'Segment assets',No SME / Birbank Business segment is disclosed

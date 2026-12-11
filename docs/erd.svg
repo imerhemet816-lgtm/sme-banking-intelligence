@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1102" width="1240" height="1102" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1240" height="1102" fill="#FFFFFF"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#0B1F3A">SME Banking Intelligence – star schema (SQLite)</text>
+<text x="30" y="56" font-size="12" fill="#6B7785">Facts (centre) carry grain + lineage (source_cell / source_location). PK/FK enforced; dim_date joins fact_payment_indicator on period (monthly grain).</text>
+<path d="M1210,214.5 C1060.0,214.5 1060.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<path d="M770,969.5 C840.0,969.5 840.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<path d="M770,802.5 C840.0,802.5 840.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<path d="M770,635.5 C840.0,635.5 840.0,372.5 910,372.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="372.5" r="3.5" fill="#A3ADBD"/>
+<path d="M770,635.5 C840.0,635.5 840.0,214.5 910,214.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="214.5" r="3.5" fill="#A3ADBD"/>
+<path d="M770,635.5 C840.0,635.5 840.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<path d="M470,301.5 C400.0,301.5 400.0,314.0 330,314.0" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="330" cy="314.0" r="3.5" fill="#A3ADBD"/>
+<path d="M470,301.5 C400.0,301.5 400.0,446.5 330,446.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="330" cy="446.5" r="3.5" fill="#A3ADBD"/>
+<path d="M470,301.5 C400.0,301.5 400.0,562.0 330,562.0" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="330" cy="562.0" r="3.5" fill="#A3ADBD"/>
+<path d="M770,301.5 C840.0,301.5 840.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<path d="M470,134.5 C400.0,134.5 400.0,156.0 330,156.0" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="330" cy="156.0" r="3.5" fill="#A3ADBD"/>
+<path d="M470,134.5 C400.0,134.5 400.0,562.0 330,562.0" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="330" cy="562.0" r="3.5" fill="#A3ADBD"/>
+<path d="M770,134.5 C840.0,134.5 840.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<path d="M470,468.5 C400.0,468.5 400.0,562.0 330,562.0" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="330" cy="562.0" r="3.5" fill="#A3ADBD"/>
+<path d="M770,468.5 C840.0,468.5 840.0,530.5 910,530.5" fill="none" stroke="#A3ADBD" stroke-width="1.4"/>
+<circle cx="910" cy="530.5" r="3.5" fill="#A3ADBD"/>
+<rect x="30" y="90" width="300" height="132" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="30" y="90" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="30" y="104" width="300" height="12" fill="#0B1F3A"/>
+<text x="40" y="108" font-size="13" font-weight="700" fill="#FFFFFF">dim_geo</text>
+<text x="40" y="132" font-size="11.5" fill="#6B7785">geo_code</text>
+<text x="40" y="149" font-size="11.5" fill="#6B7785">name_az</text>
+<text x="40" y="166" font-size="11.5" fill="#6B7785">name_en</text>
+<text x="40" y="183" font-size="11.5" fill="#6B7785">geo_level</text>
+<text x="40" y="200" font-size="11.5" fill="#6B7785">parent_geo_code</text>
+<text x="40" y="217" font-size="11.5" fill="#6B7785">source_row</text>
+<rect x="30" y="248" width="300" height="132" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="30" y="248" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="30" y="262" width="300" height="12" fill="#0B1F3A"/>
+<text x="40" y="266" font-size="13" font-weight="700" fill="#FFFFFF">dim_activity</text>
+<text x="40" y="290" font-size="11.5" fill="#6B7785">activity_code</text>
+<text x="40" y="307" font-size="11.5" fill="#6B7785">name_az</text>
+<text x="40" y="324" font-size="11.5" fill="#6B7785">name_en</text>
+<text x="40" y="341" font-size="11.5" fill="#6B7785">activity_level</text>
+<text x="40" y="358" font-size="11.5" fill="#6B7785">parent_activity_code</text>
+<text x="40" y="375" font-size="11.5" fill="#6B7785">source_row</text>
+<rect x="30" y="406" width="300" height="81" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="30" y="406" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="30" y="420" width="300" height="12" fill="#0B1F3A"/>
+<text x="40" y="424" font-size="13" font-weight="700" fill="#FFFFFF">dim_ownership</text>
+<text x="40" y="448" font-size="11.5" fill="#6B7785">ownership_code</text>
+<text x="40" y="465" font-size="11.5" fill="#6B7785">name_en</text>
+<text x="40" y="482" font-size="11.5" fill="#6B7785">parent_ownership_code</text>
+<rect x="30" y="513" width="300" height="98" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="30" y="513" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="30" y="527" width="300" height="12" fill="#0B1F3A"/>
+<text x="40" y="531" font-size="13" font-weight="700" fill="#FFFFFF">dim_size_class</text>
+<text x="40" y="555" font-size="11.5" fill="#6B7785">size_class</text>
+<text x="40" y="572" font-size="11.5" fill="#6B7785">label_az</text>
+<text x="40" y="589" font-size="11.5" fill="#6B7785">label_en</text>
+<text x="40" y="606" font-size="11.5" fill="#6B7785">sort</text>
+<rect x="470" y="60" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5"/>
+<rect x="470" y="60" width="300" height="26" rx="8" fill="#0FA3A3"/><rect x="470" y="74" width="300" height="12" fill="#0FA3A3"/>
+<text x="480" y="78" font-size="13" font-weight="700" fill="#FFFFFF">fact_sme_region</text>
+<text x="480" y="102" font-size="11.5" fill="#0B1F3A">source_id (FK)</text>
+<text x="480" y="119" font-size="11.5" fill="#6B7785">year</text>
+<text x="480" y="136" font-size="11.5" fill="#0B1F3A">geo_code (FK)</text>
+<text x="480" y="153" font-size="11.5" fill="#0B1F3A">size_class (FK)</text>
+<text x="480" y="170" font-size="11.5" fill="#6B7785">entity_count</text>
+<text x="480" y="187" font-size="11.5" fill="#6B7785">na_flag</text>
+<text x="480" y="204" font-size="11.5" fill="#6B7785">is_subtotal …</text>
+<rect x="470" y="227" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5"/>
+<rect x="470" y="227" width="300" height="26" rx="8" fill="#0FA3A3"/><rect x="470" y="241" width="300" height="12" fill="#0FA3A3"/>
+<text x="480" y="245" font-size="13" font-weight="700" fill="#FFFFFF">fact_sme_activity</text>
+<text x="480" y="269" font-size="11.5" fill="#0B1F3A">source_id (FK)</text>
+<text x="480" y="286" font-size="11.5" fill="#6B7785">year</text>
+<text x="480" y="303" font-size="11.5" fill="#0B1F3A">activity_code (FK)</text>
+<text x="480" y="320" font-size="11.5" fill="#0B1F3A">ownership_code (FK)</text>
+<text x="480" y="337" font-size="11.5" fill="#0B1F3A">size_class (FK)</text>
+<text x="480" y="354" font-size="11.5" fill="#6B7785">entity_count</text>
+<text x="480" y="371" font-size="11.5" fill="#6B7785">na_flag …</text>
+<rect x="470" y="394" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5"/>
+<rect x="470" y="394" width="300" height="26" rx="8" fill="#0FA3A3"/><rect x="470" y="408" width="300" height="12" fill="#0FA3A3"/>
+<text x="480" y="412" font-size="13" font-weight="700" fill="#FFFFFF">fact_sme_size_legal</text>
+<text x="480" y="436" font-size="11.5" fill="#0B1F3A">source_id (FK)</text>
+<text x="480" y="453" font-size="11.5" fill="#6B7785">year</text>
+<text x="480" y="470" font-size="11.5" fill="#0B1F3A">size_class (FK)</text>
+<text x="480" y="487" font-size="11.5" fill="#6B7785">legal_form</text>
+<text x="480" y="504" font-size="11.5" fill="#6B7785">entity_count</text>
+<text x="480" y="521" font-size="11.5" fill="#6B7785">is_subtotal</text>
+<text x="480" y="538" font-size="11.5" fill="#6B7785">na_flag …</text>
+<rect x="470" y="561" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5"/>
+<rect x="470" y="561" width="300" height="26" rx="8" fill="#0FA3A3"/><rect x="470" y="575" width="300" height="12" fill="#0FA3A3"/>
+<text x="480" y="579" font-size="13" font-weight="700" fill="#FFFFFF">fact_payment_indicator</text>
+<text x="480" y="603" font-size="11.5" fill="#0B1F3A">source_id (FK)</text>
+<text x="480" y="620" font-size="11.5" fill="#6B7785">grain</text>
+<text x="480" y="637" font-size="11.5" fill="#6B7785">period</text>
+<text x="480" y="654" font-size="11.5" fill="#6B7785">year</text>
+<text x="480" y="671" font-size="11.5" fill="#6B7785">month</text>
+<text x="480" y="688" font-size="11.5" fill="#0B1F3A">metric_code (FK)</text>
+<text x="480" y="705" font-size="11.5" fill="#6B7785">value …</text>
+<rect x="470" y="728" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5"/>
+<rect x="470" y="728" width="300" height="26" rx="8" fill="#0FA3A3"/><rect x="470" y="742" width="300" height="12" fill="#0FA3A3"/>
+<text x="480" y="746" font-size="13" font-weight="700" fill="#FFFFFF">fact_kapital_ifrs</text>
+<text x="480" y="770" font-size="11.5" fill="#0B1F3A">source_id (FK)</text>
+<text x="480" y="787" font-size="11.5" fill="#6B7785">scope</text>
+<text x="480" y="804" font-size="11.5" fill="#6B7785">fiscal_year</text>
+<text x="480" y="821" font-size="11.5" fill="#6B7785">line_code</text>
+<text x="480" y="838" font-size="11.5" fill="#6B7785">segment</text>
+<text x="480" y="855" font-size="11.5" fill="#6B7785">value_thousand_azn</text>
+<text x="480" y="872" font-size="11.5" fill="#6B7785">statement …</text>
+<rect x="470" y="895" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5"/>
+<rect x="470" y="895" width="300" height="26" rx="8" fill="#0FA3A3"/><rect x="470" y="909" width="300" height="12" fill="#0FA3A3"/>
+<text x="480" y="913" font-size="13" font-weight="700" fill="#FFFFFF">fact_competitor_offer</text>
+<text x="480" y="937" font-size="11.5" fill="#6B7785">provider</text>
+<text x="480" y="954" font-size="11.5" fill="#6B7785">product</text>
+<text x="480" y="971" font-size="11.5" fill="#6B7785">attribute_code</text>
+<text x="480" y="988" font-size="11.5" fill="#6B7785">attribute_label</text>
+<text x="480" y="1005" font-size="11.5" fill="#6B7785">value</text>
+<text x="480" y="1022" font-size="11.5" fill="#6B7785">value_az</text>
+<text x="480" y="1039" font-size="11.5" fill="#6B7785">unit …</text>
+<rect x="910" y="140" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="910" y="140" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="910" y="154" width="300" height="12" fill="#0B1F3A"/>
+<text x="920" y="158" font-size="13" font-weight="700" fill="#FFFFFF">dim_metric</text>
+<text x="920" y="182" font-size="11.5" fill="#6B7785">metric_code</text>
+<text x="920" y="199" font-size="11.5" fill="#0B1F3A">source_id (FK)</text>
+<text x="920" y="216" font-size="11.5" fill="#6B7785">name_en</text>
+<text x="920" y="233" font-size="11.5" fill="#6B7785">name_az</text>
+<text x="920" y="250" font-size="11.5" fill="#6B7785">unit</text>
+<text x="920" y="267" font-size="11.5" fill="#6B7785">measure_type</text>
+<text x="920" y="284" font-size="11.5" fill="#6B7785">parent_metric_code …</text>
+<rect x="910" y="315" width="300" height="115" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="910" y="315" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="910" y="329" width="300" height="12" fill="#0B1F3A"/>
+<text x="920" y="333" font-size="13" font-weight="700" fill="#FFFFFF">dim_date</text>
+<text x="920" y="357" font-size="11.5" fill="#6B7785">period</text>
+<text x="920" y="374" font-size="11.5" fill="#6B7785">year</text>
+<text x="920" y="391" font-size="11.5" fill="#6B7785">month</text>
+<text x="920" y="408" font-size="11.5" fill="#6B7785">quarter</text>
+<text x="920" y="425" font-size="11.5" fill="#6B7785">month_start</text>
+<rect x="910" y="456" width="300" height="149" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+<rect x="910" y="456" width="300" height="26" rx="8" fill="#0B1F3A"/><rect x="910" y="470" width="300" height="12" fill="#0B1F3A"/>
+<text x="920" y="474" font-size="13" font-weight="700" fill="#FFFFFF">dim_source</text>
+<text x="920" y="498" font-size="11.5" fill="#6B7785">source_id</text>
+<text x="920" y="515" font-size="11.5" fill="#6B7785">publisher</text>
+<text x="920" y="532" font-size="11.5" fill="#6B7785">title</text>
+<text x="920" y="549" font-size="11.5" fill="#6B7785">url</text>
+<text x="920" y="566" font-size="11.5" fill="#6B7785">unit</text>
+<text x="920" y="583" font-size="11.5" fill="#6B7785">coverage</text>
+<text x="920" y="600" font-size="11.5" fill="#6B7785">fact_class …</text>
+</svg>

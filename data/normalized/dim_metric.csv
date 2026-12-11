@@ -1,0 +1,72 @@
+metric_code,source_id,name_en,name_az,unit,measure_type,parent_metric_code,source_column,perspective,additive_over_time
+cards_total,CBAR_4_5,Payment cards issued by residents (end of period),"Ödəniş kartları, cəmi",thousand cards,stock,,B,issuing: cards issued by residents (incl. use abroad),0
+cards_contactless,CBAR_4_5,of which contactless cards,o cümlədən təmassız,thousand cards,stock,cards_total,C,issuing: cards issued by residents (incl. use abroad),0
+cards_debit_social,CBAR_4_5,Debit cards - social,Sosial kartlar,thousand cards,stock,cards_total,D,issuing: cards issued by residents (incl. use abroad),0
+cards_debit_salary,CBAR_4_5,Debit cards - salary,Əməkhaqqı kartları,thousand cards,stock,cards_total,E,issuing: cards issued by residents (incl. use abroad),0
+cards_debit_other,CBAR_4_5,Debit cards - other,Digər debet,thousand cards,stock,cards_total,F,issuing: cards issued by residents (incl. use abroad),0
+cards_credit,CBAR_4_5,Credit cards,Kredit kartları,thousand cards,stock,cards_total,G,issuing: cards issued by residents (incl. use abroad),0
+txn_all_cnt,CBAR_4_5,All card transactions - number,"Bütün əməliyyatlar, say",thousand transactions,flow,,H,issuing: cards issued by residents (incl. use abroad),1
+txn_all_amt,CBAR_4_5,All card transactions - amount,"Bütün əməliyyatlar, həcm",mln AZN,flow,,I,issuing: cards issued by residents (incl. use abroad),1
+dom_cash_atm_cnt,CBAR_4_5,Domestic cash withdrawal via ATM - number,ATM nağd,thousand transactions,flow,txn_all_cnt,J,issuing: cards issued by residents (incl. use abroad),1
+dom_cash_atm_amt,CBAR_4_5,Domestic cash withdrawal via ATM - amount,ATM nağd,mln AZN,flow,txn_all_amt,K,issuing: cards issued by residents (incl. use abroad),1
+dom_cash_pos_cnt,CBAR_4_5,Domestic cash withdrawal via POS - number,POS nağd,thousand transactions,flow,txn_all_cnt,L,issuing: cards issued by residents (incl. use abroad),1
+dom_cash_pos_amt,CBAR_4_5,Domestic cash withdrawal via POS - amount,POS nağd,mln AZN,flow,txn_all_amt,M,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_atm_cnt,CBAR_4_5,Domestic non-cash payments via ATM - number,ATM nağdsız,thousand transactions,flow,txn_all_cnt,N,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_atm_amt,CBAR_4_5,Domestic non-cash payments via ATM - amount,ATM nağdsız,mln AZN,flow,txn_all_amt,O,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_pos_cnt,CBAR_4_5,Domestic non-cash payments via POS - number,POS nağdsız,thousand transactions,flow,txn_all_cnt,P,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_pos_amt,CBAR_4_5,Domestic non-cash payments via POS - amount,POS nağdsız,mln AZN,flow,txn_all_amt,Q,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_pos_contactless_cnt,CBAR_4_5,of which contactless POS - number,təmassız POS,thousand transactions,flow,dom_noncash_pos_cnt,R,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_pos_contactless_amt,CBAR_4_5,of which contactless POS - amount,təmassız POS,mln AZN,flow,dom_noncash_pos_amt,S,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_online_cnt,CBAR_4_5,"Domestic payments via websites, mobile apps, other e-networks - number",İnternet/mobil,thousand transactions,flow,txn_all_cnt,T,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_online_amt,CBAR_4_5,"Domestic payments via websites, mobile apps, other e-networks - amount",İnternet/mobil,mln AZN,flow,txn_all_amt,U,issuing: cards issued by residents (incl. use abroad),1
+ecom_goods_cnt,CBAR_4_5,of which e-commerce payment for goods - number,e-ticarət: mal,thousand transactions,flow,dom_noncash_online_cnt,V,issuing: cards issued by residents (incl. use abroad),1
+ecom_goods_amt,CBAR_4_5,of which e-commerce payment for goods - amount,e-ticarət: mal,mln AZN,flow,dom_noncash_online_amt,W,issuing: cards issued by residents (incl. use abroad),1
+ecom_services_cnt,CBAR_4_5,of which e-commerce payment for works/services - number,e-ticarət: xidmət,thousand transactions,flow,dom_noncash_online_cnt,X,issuing: cards issued by residents (incl. use abroad),1
+ecom_services_amt,CBAR_4_5,of which e-commerce payment for works/services - amount,e-ticarət: xidmət,mln AZN,flow,dom_noncash_online_amt,Y,issuing: cards issued by residents (incl. use abroad),1
+card_to_card_cnt,CBAR_4_5,of which transfers to another payment card - number,kartdan karta,thousand transactions,flow,dom_noncash_online_cnt,Z,issuing: cards issued by residents (incl. use abroad),1
+card_to_card_amt,CBAR_4_5,of which transfers to another payment card - amount,kartdan karta,mln AZN,flow,dom_noncash_online_amt,AA,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_selfservice_cnt,CBAR_4_5,Domestic payments via self-service terminals - number,özünəxidmət,thousand transactions,flow,txn_all_cnt,AB,issuing: cards issued by residents (incl. use abroad),1
+dom_noncash_selfservice_amt,CBAR_4_5,Domestic payments via self-service terminals - amount,özünəxidmət,mln AZN,flow,txn_all_amt,AC,issuing: cards issued by residents (incl. use abroad),1
+abroad_total_cnt,CBAR_4_5,Operations abroad - total number,"Ölkəxarici, cəmi",thousand transactions,flow,txn_all_cnt,AD,issuing: cards issued by residents (incl. use abroad),1
+abroad_total_amt,CBAR_4_5,Operations abroad - total amount,"Ölkəxarici, cəmi",mln AZN,flow,txn_all_amt,AE,issuing: cards issued by residents (incl. use abroad),1
+abroad_cash_cnt,CBAR_4_5,Abroad cash withdrawal - number,Ölkəxarici nağd,thousand transactions,flow,abroad_total_cnt,AF,issuing: cards issued by residents (incl. use abroad),1
+abroad_cash_amt,CBAR_4_5,Abroad cash withdrawal - amount,Ölkəxarici nağd,mln AZN,flow,abroad_total_amt,AG,issuing: cards issued by residents (incl. use abroad),1
+abroad_noncash_cnt,CBAR_4_5,Abroad non-cash payments - number,Ölkəxarici nağdsız,thousand transactions,flow,abroad_total_cnt,AH,issuing: cards issued by residents (incl. use abroad),1
+abroad_noncash_amt,CBAR_4_5,Abroad non-cash payments - amount,Ölkəxarici nağdsız,mln AZN,flow,abroad_total_amt,AI,issuing: cards issued by residents (incl. use abroad),1
+debit_txn_cnt,CBAR_4_5,Debit card transactions - number,Debet kart əməliyyatları,thousand transactions,flow,,AJ,issuing: cards issued by residents (incl. use abroad),1
+debit_txn_amt,CBAR_4_5,Debit card transactions - amount,Debet kart əməliyyatları,mln AZN,flow,,AK,issuing: cards issued by residents (incl. use abroad),1
+debit_dom_pos_cnt,CBAR_4_5,Debit cards - domestic via POS - number,Debet POS,thousand transactions,flow,debit_txn_cnt,AN,issuing: cards issued by residents (incl. use abroad),1
+debit_dom_pos_amt,CBAR_4_5,Debit cards - domestic via POS - amount,Debet POS,mln AZN,flow,debit_txn_amt,AO,issuing: cards issued by residents (incl. use abroad),1
+credit_txn_cnt,CBAR_4_5,Credit card transactions - number,Kredit kart əməliyyatları,thousand transactions,flow,,BB,issuing: cards issued by residents (incl. use abroad),1
+credit_txn_amt,CBAR_4_5,Credit card transactions - amount,Kredit kart əməliyyatları,mln AZN,flow,,BC,issuing: cards issued by residents (incl. use abroad),1
+credit_dom_pos_cnt,CBAR_4_5,Credit cards - domestic via POS - number,Kredit POS,thousand transactions,flow,credit_txn_cnt,BF,issuing: cards issued by residents (incl. use abroad),1
+credit_dom_pos_amt,CBAR_4_5,Credit cards - domestic via POS - amount,Kredit POS,mln AZN,flow,credit_txn_amt,BG,issuing: cards issued by residents (incl. use abroad),1
+persons_per_atm,CBAR_4_6,Persons per ATM,Bir bankomata düşən əhali,thousand persons,ratio,,B,infrastructure ratios (terminal counts not published in table),0
+persons_per_pos,CBAR_4_6,Persons per POS terminal,Bir POS-terminala düşən əhali,thousand persons,ratio,,C,infrastructure ratios (terminal counts not published in table),0
+persons_per_pos_trade,CBAR_4_6,Persons per POS terminal in trade & service,Ticarət/xidmət POS-a düşən əhali,thousand persons,ratio,,D,infrastructure ratios (terminal counts not published in table),0
+ops_per_1000_cards_cnt,CBAR_4_6,Monthly-average operations per 1000 cards - number,1000 karta düşən əməliyyat sayı,transactions,ratio,,E,infrastructure ratios (terminal counts not published in table),0
+ops_per_1000_cards_amt,CBAR_4_6,Monthly-average operations per 1000 cards - volume,1000 karta düşən həcm,AZN,ratio,,F,infrastructure ratios (terminal counts not published in table),0
+ops_per_atm_cnt,CBAR_4_6,Monthly-average operations per ATM - number,ATM üzrə say,transactions,ratio,,G,infrastructure ratios (terminal counts not published in table),0
+ops_per_atm_amt,CBAR_4_6,Monthly-average operations per ATM - volume,ATM üzrə həcm,AZN,ratio,,H,infrastructure ratios (terminal counts not published in table),0
+avg_ticket_atm,CBAR_4_6,Average value of one ATM operation,ATM orta məbləğ,AZN,ratio,,I,infrastructure ratios (terminal counts not published in table),0
+ops_per_pos_cnt,CBAR_4_6,Monthly-average operations per POS terminal - number,POS üzrə say,transactions,ratio,,J,infrastructure ratios (terminal counts not published in table),0
+ops_per_pos_trade_cnt,CBAR_4_6,Monthly-average operations per trade/service POS - number,Ticarət POS üzrə say,transactions,ratio,,K,infrastructure ratios (terminal counts not published in table),0
+ops_per_pos_amt,CBAR_4_6,Monthly-average operations per POS terminal - volume,POS üzrə həcm,AZN,ratio,,L,infrastructure ratios (terminal counts not published in table),0
+ops_per_pos_trade_amt,CBAR_4_6,Monthly-average operations per trade/service POS - volume,Ticarət POS üzrə həcm,AZN,ratio,,M,infrastructure ratios (terminal counts not published in table),0
+avg_ticket_pos,CBAR_4_6,Average value of one POS operation,POS orta məbləğ,AZN,ratio,,N,infrastructure ratios (terminal counts not published in table),0
+avg_ticket_pos_trade,CBAR_4_6,Average value of one trade/service POS operation,Ticarət POS orta məbləğ,AZN,ratio,,O,infrastructure ratios (terminal counts not published in table),0
+customers_total,CBAR_4_7,Bank customers (end of period),Bank müştəriləri,persons,stock,,B,customer accounts & e-banking (all banks + Azerpost since 2016),0
+customers_individuals,CBAR_4_7,of which individuals,fiziki şəxslər,persons,stock,customers_total,C,customer accounts & e-banking (all banks + Azerpost since 2016),0
+customers_ie,CBAR_4_7,of which individuals engaged in entrepreneurship,sahibkarlıqla məşğul olanlar,persons,stock,customers_individuals,D,customer accounts & e-banking (all banks + Azerpost since 2016),0
+customers_legal,CBAR_4_7,of which legal entities,hüquqi şəxslər,persons,stock,customers_total,E,customer accounts & e-banking (all banks + Azerpost since 2016),0
+accounts_total,CBAR_4_7,Customer accounts (end of period),Müştəri hesabları,accounts,stock,,F,customer accounts & e-banking (all banks + Azerpost since 2016),0
+accounts_current,CBAR_4_7,of which current (transaction) accounts,cari hesablar,accounts,stock,accounts_total,G,customer accounts & e-banking (all banks + Azerpost since 2016),0
+accounts_credit,CBAR_4_7,of which credit accounts,kredit hesabları,accounts,stock,accounts_total,H,customer accounts & e-banking (all banks + Azerpost since 2016),0
+accounts_deposit,CBAR_4_7,of which deposit accounts,depozit hesabları,accounts,stock,accounts_total,I,customer accounts & e-banking (all banks + Azerpost since 2016),0
+current_acc_individuals,CBAR_4_7,Current accounts - individuals,cari: fiziki şəxslər,accounts,stock,accounts_current,J,customer accounts & e-banking (all banks + Azerpost since 2016),0
+current_acc_ie,CBAR_4_7,Current accounts - of which entrepreneurs,cari: sahibkarlar,accounts,stock,current_acc_individuals,K,customer accounts & e-banking (all banks + Azerpost since 2016),0
+current_acc_legal,CBAR_4_7,Current accounts - legal entities,cari: hüquqi şəxslər,accounts,stock,accounts_current,L,customer accounts & e-banking (all banks + Azerpost since 2016),0
+internet_banking_cnt,CBAR_4_7,Internet banking operations - number,"internet bankçılıq, say",thousand operations,flow,,M,customer accounts & e-banking (all banks + Azerpost since 2016),1
+internet_banking_amt,CBAR_4_7,Internet banking operations - volume,"internet bankçılıq, həcm",mln AZN,flow,,N,customer accounts & e-banking (all banks + Azerpost since 2016),1
+mobile_banking_cnt,CBAR_4_7,Mobile banking operations - number,"mobil bankçılıq, say",thousand operations,flow,,O,customer accounts & e-banking (all banks + Azerpost since 2016),1
+mobile_banking_amt,CBAR_4_7,Mobile banking operations - volume,"mobil bankçılıq, həcm",mln AZN,flow,,P,customer accounts & e-banking (all banks + Azerpost since 2016),1

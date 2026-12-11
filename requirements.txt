@@ -1,0 +1,6 @@
+# Python 3.11+
+xlrd>=2.0        # SSC .xls parsing
+openpyxl>=3.1    # CBAR .xlsx parsing and workbook build
+pytest>=7
+# External tools: pdftotext (poppler-utils) for the Kapital PDF, LibreOffice (workbook recalculation test),
+# Node 18+ with pptxgenjs (deck) and playwright/Chromium (dashboard screenshots, ERD PNG, report PDFs)

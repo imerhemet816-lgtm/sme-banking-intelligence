@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="utf-8"><title>Qərar memorandumu (AZ)</title><style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Arial,Helvetica,sans-serif;color:#0B1F3A;font-size:10.5pt;line-height:1.45;max-width:180mm;margin:0 auto}
+h1{font-size:20pt;margin:0 0 4px}h2{break-after:avoid;font-size:13.5pt;margin:18px 0 6px;color:#0B1F3A}h3{font-size:11pt;margin:12px 0 4px}
+.sub{color:#4A5A70;font-size:9.5pt;margin-bottom:10px}
+.tag{display:inline-block;font-size:8pt;font-weight:bold;padding:1px 6px;border-radius:8px;margin-right:4px;color:#fff}
+.nf{background:#2F6BC0}.cf{background:#0B6E6E}.der{background:#4A5A70}.mco{background:#8A6D00}.unk{background:#B42318}.hyp{background:#8253D6}
+table{border-collapse:collapse;width:100%;font-size:9pt;margin:6px 0}th,td{border-bottom:1px solid #D5DCE6;padding:4px 6px;text-align:left;vertical-align:top}
+th{background:#EEF2F7}td.r{text-align:right;white-space:nowrap}
+img{max-width:100%;max-height:110mm;display:block;margin-left:auto;margin-right:auto;break-inside:avoid;border:1px solid #E3E8EF;border-radius:4px;margin:4px 0}
+.cap{font-size:8.5pt;color:#4A5A70;margin:-2px 0 10px}
+.box{background:#F3F6FA;border-radius:6px;padding:8px 12px;margin:8px 0}.hypbox{background:#F4EFFC;border-radius:6px;padding:8px 12px;margin:8px 0}
+.pb{page-break-before:always}ul{margin:4px 0 6px 18px;padding:0}li{margin:2px 0}
+</style></head><body>
+<h1>Qərar memorandumu</h1>
+<div class="sub">Kimə: KOB / Biznes bankçılığı rəhbərliyi · Mövzu: Birbank Biznes tacir ödənişləri — növbəti addım · Tarix: 2026-12-11</div>
+<p class="sub"><span class="tag nf">MF</span>milli fakt · <span class="tag cf">KF</span>konsolidə fakt · <span class="tag der">TÖR</span>törəmə · <span class="tag mco">ƏY</span>əl ilə yoxlanılmış ictimai müşahidə · <span class="tag unk">NAMƏLUM</span> · <span class="tag hyp">HİPOTETİK</span>ayrıca ssenari</p>
+<h2>Tövsiyə</h2>
+<p><b>Miqyaslı investisiya qərarı hələ verilməməlidir. Əvəzində iki addım təsdiqlənsin:</b> (1) daxili məlumat sorğusu (<code>docs/internal_data_request.md</code>) və (2) ölçülən müqayisə qrupu ilə 20 həftəlik avtomatik üzləşdirmə pilotu. Bu addımlar başa çatandan sonra Excel modelinin Base sütunu faktiki məlumatla doldurulur və qərar ondan sonra verilir.</p>
+<h2>Əsaslandırma</h2>
+<ul>
+<li><span class="tag nf">MF</span>Bazar böyükdür və böyüyür. 424 437 aktiv MKOS var (5,8%); kiçik və orta seqment ən sürətli artır (13,1% / 11,2%).</li>
+<li><span class="tag nf">MF</span>Kartla ödəniş sürətlə kiçik çeklərə keçir. POS sayı YTD 49,4% artıb, məbləğ 12,2%; orta çek 11,15 AZN-dir. Üzləşdirmə yükünün artıb-artmadığı pilotda yoxlanacaq.</li>
+<li><span class="tag cf">KF</span>Kart xidməti qrupun haqq-komissiya gəlirinin 59,7%-ni verir. Məhsul səviyyəsində gəlirlilik isə açıqlanmır.</li>
+<li><span class="tag mco">ƏY</span>Rəqiblər pulsuz POS / mobil POS və rəqəmsal qoşulma təklif edir. ABB-nin yeganə yoxlanılmış dərəcəsi (1,65%) korporativ fiziki POS-un "Digər" sətridir və universal deyil.</li>
+<li><span class="tag hyp">HİPOTETİK</span>İllüstrativ ssenari MDR və interçeync fərziyyələrinə çox həssasdır: M21 başabaş, 36 ayda geri ödəmə yoxdur. Bu nəticə yalnız qərarın faktiki məlumatsız verilməməli olduğunu göstərir.</li></ul>
+<h2>Qərar meyarları (pilotdan sonra)</h2>
+<table><tr><th>Şərt</th><th>Qərar</th></tr>
+<tr><td>Avtomatik uyğunlaşma ≥95%, həll vaxtı ≥30% qısa (DiD), churn və müraciətlər pis deyil</td><td>Miqyaslandır. Base modeli faktiki məlumatla yenilə və investisiya komitəsinə təqdim et</td></tr>
+<tr><td>Əməliyyat KPI-ları ödənilir, churn və ya müraciətlər pisləşir</td><td>Dizaynı düzəlt, 8 həftəlik təkrar test</td></tr>
+<tr><td>Avtomatik uyğunlaşma və ya həll vaxtı meyarı ödənilmir</td><td>Dayandır, xərcləri qeyd et</td></tr></table>
+<h2>Tələb olunan təsdiqlər</h2>
+<ul><li>Məlumat sahibi, İnformasiya təhlükəsizliyi və Komplayens: psevdonimləşdirilmiş, aqreqat məlumat (n ≥ 10).</li>
+<li>Məhsul komandası: pilot üçün kabinetdə üzləşdirmə hesabatı (MVP) və istisna növbəsi.</li></ul>
+<h2>Naməlumlar</h2>
+<p><span class="tag unk">NAMƏLUM</span>Birbank Biznes tacir sayı, ekvayrinq TPV, MDR gəliri, xərclər, churn, məhsul gəlirliliyi.</p>
+<p class="cap">Mənbələr: ARDSK 002/003/005; AMB 4.5–4.7 (2026-10-dək); Kapital Bank 2025 konsolidə IFRS (s. 8, 29, 53); birbank.business, PAŞA Bank səhifələri; ABB üzrə əl ilə yoxlanılmış müşahidələr. Müstəqil analitik araşdırma. Kapital Bank / Birbank ilə əlaqəli deyil və onların təsdiqi yoxdur. Yalnız ictimai mənbələr; şəxsi məlumat yoxdur. Bankın adaptasiya, TPV, gəlir və məhsul gəlirliliyi göstəriciləri NAMƏLUMDUR.</p></body></html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SME Banking Intelligence | Birbank Business – SME məhsul performansı və maliyyə əsaslandırması</title>
+<style>
+:root{--ink:#0B1F3A;--ink2:#44546A;--muted:#6B7785;--line:#E3E8EF;--bg:#F4F6FA;--card:#FFFFFF;
+--navy:#2F6BC0;--teal:#0FA3A3;--purple:#8253D6;--grey:#A3ADBD;--head:#0B1F3A;--warn:#B42318}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--head);color:#fff;padding:18px 28px 0}
+header h1{margin:0;font-size:20px;font-weight:650;letter-spacing:.2px}
+header p{margin:4px 0 12px;color:#C9D3E3;font-size:13px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;border:0;color:#C9D3E3;padding:10px 14px;font-size:13.5px;cursor:pointer;border-bottom:3px solid transparent}
+nav button[aria-selected=true]{color:#fff;border-bottom-color:var(--teal);font-weight:600}
+main{padding:20px 28px 40px;max-width:1360px;margin:0 auto}
+.page{display:none}.page.active{display:block}
+.legendbar{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:0 0 14px}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600}
+.t-nat{background:#E0F4F4;color:#0B6B6B}.t-cons{background:#E4ECF8;color:#1F4E8C}.t-der{background:#EEF0F3;color:#44546A}
+.t-unk{background:#FDECEA;color:#9A1B12}.t-hyp{background:#EFE8FB;color:#5B2DB0}.t-man{background:#FFF4D6;color:#7A5A00}
+.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.g4,.g3{grid-template-columns:repeat(2,1fr)}.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;position:relative}
+.card h3{margin:0 0 2px;font-size:15px}.card .sub{font-size:12px;color:var(--muted);margin:0 0 10px}
+.kpi .v{font-size:28px;font-weight:700;margin:6px 0 2px}.kpi .d{font-size:12.5px;color:var(--ink2)}
+.kpi .l{font-size:12.5px;color:var(--ink2)}
+.cap{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.45}
+.tbtn{position:absolute;top:12px;right:14px;font-size:11px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer;color:var(--ink2)}
+svg text{font-family:inherit}
+.tt{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(11,31,58,.14);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--ink);max-width:300px;display:none;z-index:9}
+.tt b{display:block;margin-bottom:3px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#F7F9FC;color:var(--ink2);font-weight:600}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.dtable{display:none;max-height:300px;overflow:auto;margin-top:8px}
+.note{background:#FFF;border-left:4px solid var(--teal);padding:10px 14px;font-size:13px;color:var(--ink2);border-radius:6px;margin-bottom:16px}
+.note.hyp{border-left-color:var(--purple)}.note.unk{border-left-color:var(--warn)}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink2);margin-bottom:4px}.sw{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+footer{font-size:11.5px;color:var(--muted);padding:0 28px 30px;max-width:1360px;margin:0 auto}
+</style>
+</head>
+<body data-palette="#2F6BC0,#0FA3A3,#8253D6">
+<header>
+  <h1>SME Banking Intelligence | Birbank Business – SME məhsul performansı və maliyyə əsaslandırması</h1>
+  <p>Müstəqil analitik araşdırma · Kapital Bank tərəfindən təsdiqlənməyib · Milli məlumat: ARDSK 2023–2024, AMB __LATEST__-dək · Bank səviyyəli göstəricilər (adoption, TPV, gəlir, mənfəət) <b>naməlumdur</b></p>
+  <nav role="tablist" id="nav"></nav>
+</header>
+<main>
+  <div class="legendbar">
+    <span><span class="tag t-nat">Milli fakt</span> ARDSK / AMB</span>
+    <span><span class="tag t-cons">Konsolidə fakt</span> Kapital Bank Qrupu, IFRS 2025</span>
+    <span><span class="tag t-der">Törəmə</span> hesablanmış nisbət</span>
+    <span><span class="tag t-man">Əl ilə yoxlanılıb</span> ictimai müşahidə</span>
+    <span><span class="tag t-unk">Naməlum</span> daxili məlumat tələb olunur</span>
+    <span><span class="tag t-hyp">Hipotetik</span> illüstrativ ssenari</span>
+  </div>
+
+  <section class="page" id="p1">
+    <div class="grid g4" id="kpi1"></div>
+    <div class="grid g4" id="kpiOverview" style="margin-top:12px"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Seqment üzrə illik artım, 2024 vs 2023</h3><p class="sub">Aktiv subyektlərin sayı, % dəyişmə · <span class="tag t-der">Törəmə</span></p><div id="c_yoy"></div>
+        <div class="cap">Mənbə: ARDSK, 002.xls (Sheet1!B5:G8). Kiçik və orta subyektlər yalnız hüquqi şəxslərdir (fərdi sahibkar sütunu "-" = tətbiq olunmur, 0 kimi götürülməyib).</div></div>
+      <div class="card"><h3>Ölçü strukturu, 2024</h3><p class="sub">Paylar, subtotal təkrarı olmadan · <span class="tag t-der">Törəmə</span></p><div id="c_mix"></div>
+        <div class="cap">Mənbə: ARDSK 002.xls; pay = seqment / ümumi say (2024: 424 437). SQL: v_sme_segment_share.</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="p2">
+    <div class="note">Regional paylar yalnız <b>iqtisadi rayon</b> səviyyəsində hesablanır (Bakı və Naxçıvan daxil, 14 vahid); rayonlar ikinci dəfə toplanmır. SQL testi: ssc003_regions_sum_to_country = 0 xəta.</div>
+    <div class="grid g2">
+      <div class="card"><h3>İqtisadi rayonlar üzrə aktiv MKOS, 2024</h3><p class="sub">Say · üzərinə gəlin: pay, illik artım, mikro payı · <span class="tag t-nat">Milli fakt</span></p><button class="tbtn" data-t="t_reg">Cədvəl</button><div id="c_reg"></div><div class="dtable" id="t_reg"></div>
+        <div class="cap">Mənbə: ARDSK, 003.xls (sütun F, iqtisadi rayon sətirləri). Ölkə cəmi 424 437.</div></div>
+      <div class="card"><h3>İllik artım, 2024 vs 2023</h3><p class="sub">% dəyişmə, iqtisadi rayon · <span class="tag t-der">Törəmə</span></p><div id="c_regyoy"></div>
+        <div class="cap">Kiçik baza effekti: Şərqi Zəngəzur (2 245) və Naxçıvan yüksək faiz göstərir; mütləq artım Bakıda ən böyükdür (+9 182).</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="p3">
+    <div class="note">Fəaliyyət sahələri bölmə səviyyəsindədir; "Sənaye cəmi" alt sahələri (mədənçıxarma, emal, enerji, su) və mülkiyyət bölgüləri ayrıca toplanmır.</div>
+    <div class="grid g2">
+      <div class="card"><h3>Fəaliyyət sahələri üzrə aktiv MKOS, 2024</h3><p class="sub">Say · <span class="tag t-nat">Milli fakt</span></p><button class="tbtn" data-t="t_act">Cədvəl</button><div id="c_act"></div><div class="dtable" id="t_act"></div>
+        <div class="cap">Mənbə: ARDSK, 005.xls (mülkiyyət = "cəmi", bölmə sətirləri).</div></div>
+      <div class="card"><h3>Kiçik + orta subyektlərin payı</h3><p class="sub">Sahə daxilində, 2024 · <span class="tag t-der">Törəmə</span></p><div id="c_actsm"></div>
+        <div class="cap">Ticarət sahəsi sayca ən böyükdür (135 552), lakin kiçik/orta payı 3.4%-dir: merçant məhsulu mikro seqment üçün sadə qoşulma tələb edir.</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="p4">
+    <div class="note">Cədvəl 4.5 <b>emitent</b> (issuing) perspektividir: rezidentlərin buraxdığı kartlarla ölkədaxili POS əməliyyatları. Bu, ekvayrinq (xarici kartlar daxil, terminal tərəfi) deyil. Cədvəl 4.6-nın terminal nisbətləri fərqli bazadır və 4.5 ilə qarışdırılmır.</div>
+    <div class="grid g4" id="kpi4"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Ölkədaxili POS nağdsız ödənişlər – həcm</h3><p class="sub">mln AZN, aylıq axın · <span class="tag t-nat">Milli fakt</span></p><button class="tbtn" data-t="t_pos">Cədvəl</button><div id="c_posamt"></div><div class="dtable" id="t_pos"></div>
+        <div class="cap">Mənbə: AMB Cədvəl 4.5, sütun Q (Həcmi, mln. manat). Emitent perspektivi.</div></div>
+      <div class="card"><h3>Ölkədaxili POS nağdsız ödənişlər – say</h3><p class="sub">min əməliyyat, aylıq · <span class="tag t-nat">Milli fakt</span></p><div id="c_poscnt"></div>
+        <div class="cap">Mənbə: AMB Cədvəl 4.5, sütun P. Say həcmdən sürətlə artır → orta çek azalır.</div></div>
+      <div class="card"><h3>Orta POS çeki (emitent tərəfi)</h3><p class="sub">AZN = həcm / say · <span class="tag t-der">Törəmə</span></p><div id="c_ticket"></div>
+        <div class="cap">Törəmə: Q×1000/P (mln/min → AZN). Terminal tərəfli 4.6 nisbəti (N sütunu) ayrıca bazadır.</div></div>
+      <div class="card"><h3>Təmassız əməliyyatların POS həcmində payı</h3><p class="sub">% · <span class="tag t-der">Törəmə</span></p><div id="c_contactless"></div>
+        <div class="cap">Törəmə: 4.5 sütun S / sütun Q.</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="p5">
+    <div class="note">E-ticarət = AMB 4.5-də "elektron ticarət vasitəsilə malın (V/W) və iş/xidmətin (X/Y) dəyərinin ödənilməsi". Kartdan karta köçürmələr (Z/AA) e-ticarətə daxil edilmir. 2025-09-dan mallar üzrə əməliyyat sayında struktur qırılma var (≈ yarıya enmə) – təsnifat dəyişikliyi ehtimalı; say üzrə trend şərh edilmir.</div>
+    <div class="grid g4" id="kpi5"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>E-ticarət ödənişləri: mallar və xidmətlər</h3><p class="sub">mln AZN, aylıq · eyni ox · <span class="tag t-nat">Milli fakt</span></p><button class="tbtn" data-t="t_ecom">Cədvəl</button><div id="c_ecom"></div><div class="dtable" id="t_ecom"></div>
+        <div class="cap">Mənbə: AMB Cədvəl 4.5, sütunlar W və Y. 2026-10 xidmətlər dəyəri dərc olunduğu kimi 2 000.000 (yuvarlaq dəyər, QA-da qeyd olunub).</div></div>
+      <div class="card"><h3>Mobil bankçılıq əməliyyatları</h3><p class="sub">mln AZN, aylıq · <span class="tag t-nat">Milli fakt</span></p><div id="c_mob"></div>
+        <div class="cap">Mənbə: AMB Cədvəl 4.7, sütun P (bütün banklar + AzərPoçt, 2016-dan).</div></div>
+      <div class="card"><h3>Sahibkar müştərilər (fərdi sahibkar)</h3><p class="sub">nəfər, dövrün sonuna (qalıq) · <span class="tag t-nat">Milli fakt</span></p><div id="c_ie"></div>
+        <div class="cap">Mənbə: AMB Cədvəl 4.7, sütun D. Bank müştəri sayı ≠ unikal sahibkar (çox banklı müştərilər təkrarlana bilər).</div></div>
+      <div class="card"><h3>Hüquqi şəxs müştərilər</h3><p class="sub">dövrün sonuna (qalıq) · <span class="tag t-nat">Milli fakt</span></p><div id="c_legal"></div>
+        <div class="cap">Mənbə: AMB Cədvəl 4.7, sütun E.</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="p6">
+    <div class="note unk"><b>Naməlum (daxili məlumat tələb olunur):</b> Birbank Business merçant sayı və aktivliyi, TPV, MDR gəliri, interçeync xərci, məhsul mənfəətliliyi. Kapital Bankın IFRS 8 seqmentləri Korporativ / Pərakəndə / Xəzinə / Ekosistemdir – KOS seqmenti açıqlanmır.</div>
+    <div class="grid g2">
+      <div class="card"><h3>Müqayisəli rəqib matrisi</h3><p class="sub">İctimai səhifələr, 2026-12-11 · <span class="tag t-nat">Səhifə mətni</span> <span class="tag t-man">Əl ilə yoxlanılıb</span></p><div id="c_matrix" style="max-height:440px;overflow:auto"></div>
+        <div class="cap">Mənbələr: birbank.business/hesab-xidmetleri/tarif-paketleri; kampaniya.pashabank.az; alb-sme.pashabank.az; ABB səhifələri konteynerə HTTP 403 qaytardı – ABB göstəriciləri 11.12.2026 tarixində rəsmi səhifələrin mətni üzrə yoxlanılıb. ABB 1.65% korporativ fiziki POS ("Digər" sətri) şərtidir, mobil POS və ya universal dərəcə deyil.</div></div>
+      <div>
+        <div class="card"><h3>Kapital Bank Qrupu: komissiya gəliri strukturu</h3><p class="sub">min AZN · <span class="tag t-cons">Konsolidə fakt</span></p><div id="c_fee"></div>
+          <div class="cap">Mənbə: 2025 konsolidə IFRS hesabatı, Qeyd 22 (PDF s. 53). Plastik kart xidmətləri gəliri 2025-də komissiya gəlirinin 59.7%-i. Qrup səviyyəsidir; Birbank Business və ya merçant məhsulu üzrə deyil.</div></div>
+        <div class="card" style="margin-top:16px"><h3 style="color:var(--purple)">HİPOTETİK: 36 aylıq kumulyativ pul axını</h3><p class="sub">AZN · illüstrativ fərziyyələr, bank məlumatı deyil · <span class="tag t-hyp">Hipotetik</span></p><div id="c_scen"></div><p class="sub" style="margin-top:10px">Aylıq əməliyyat mənfəəti (vergidən əvvəl), AZN · <span class="tag t-hyp">Hipotetik</span></p><div id="c_scenop"></div>
+          <div class="cap">Excel modeli (Calc_Scenario) ilə eyni; orta çek AMB 4.5 Okt-2026 törəmə dəyərinə bağlanıb, digər girişlər hipotetikdir. Base ssenari girişləri boşdur.</div></div>
+      </div>
+      <div class="card"><h3 style="color:var(--purple)">HİPOTETİK həssaslıq: ±20%</h3><p class="sub">M36 kumulyativ pul axınının baza ilə fərqi, AZN · <span class="tag t-hyp">Hipotetik</span></p><div id="c_tornado"></div>
+        <div class="cap">Bir dəyişən dəyişdirilir, digərləri sabit. Ən güclü sürücülər: MDR və interçeync xərci (xalis spred) – daxili məlumatla ilk yoxlanılmalı göstəricilər.</div></div>
+      <div class="card"><h3>Mənbə manifesti</h3><p class="sub">URL, status, SHA-256 (ilk 12 simvol)</p><div id="c_src" style="max-height:440px;overflow:auto"></div></div>
+    </div>
+  </section>
+</main>
+<footer>Rəngi tək daşıyıcı deyil: hər qrafikdə etiketlər, legend və cədvəl görünüşü var. Xam nəşriyyat faylları paketə daxil edilməyib; təkrar istehsal: <code>etl/etl.py --fetch</code>. Hazırlanma tarixi: 2026-12-11.</footer>
+<div class="tt" id="tt"></div>
+<script>
+const D = __DATA__;
+const C = {navy:'#2F6BC0', teal:'#0FA3A3', purple:'#8253D6', grey:'#A3ADBD', ink:'#0B1F3A', muted:'#6B7785', line:'#E3E8EF'};
+const fmt = (v,d=0)=>{if(v==null||isNaN(v))return '–';const neg=v<0;let [a,b]=Math.abs(v).toFixed(d).split('.');a=a.replace(/\B(?=(\d{3})+(?!\d))/g,' ');return (neg?'-':'')+a+(b?','+b:'')};
+const pct = (v,d=1)=> v==null?'–':(v>0?'+':'')+(v*100).toFixed(d).replace('.',',')+'%';
+const sh = (v,d=1)=> v==null?'–':(v*100).toFixed(d).replace('.',',')+'%';
+const tt = document.getElementById('tt');
+function showTT(e,html){tt.innerHTML=html;tt.style.display='block';const x=Math.min(e.clientX+14,innerWidth-310);tt.style.left=x+'px';tt.style.top=(e.clientY+14)+'px'}
+function hideTT(){tt.style.display='none'}
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(parent)parent.appendChild(n);return n}
+function nice(max){const p=Math.pow(10,Math.floor(Math.log10(max)));const m=max/p;return (m<=1?1:m<=2?2:m<=5?5:10)*p}
+
+// Line chart with crosshair tooltip; series share one axis (same unit only).
+function lineChart(id,{series,yfmt=(v)=>fmt(v),ylab='',w=600,h=250,minZero=true,bands=[],xtick=null}){
+  const host=document.getElementById(id);const svg=el('svg',{viewBox:`0 0 ${w} ${h}`,width:'100%',role:'img','aria-label':ylab},host);
+  const m={l:56,r:16,t:10,b:28};const xs=series[0].values.map(d=>d.x);const n=xs.length;
+  let all=series.flatMap(s=>s.values.map(d=>d.y)).filter(v=>v!=null);let ymax=Math.max(...all),ymin=minZero?0:Math.min(...all);
+  if(!minZero){const pad=(ymax-ymin)*.1;ymin-=pad;ymax+=pad}
+  const step=nice((ymax-ymin)/4);ymax=Math.ceil(ymax/step)*step;ymin=minZero?0:Math.floor(ymin/step)*step;
+  const X=i=>m.l+(w-m.l-m.r)*i/(n-1),Y=v=>m.t+(h-m.t-m.b)*(1-(v-ymin)/(ymax-ymin));
+  for(let v=ymin;v<=ymax+1e-9;v+=step){el('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:v===0?'#9AA5B5':C.line,'stroke-width':1},svg);
+    const t=el('text',{x:m.l-6,y:Y(v)+4,'text-anchor':'end','font-size':10.5,fill:C.muted},svg);t.textContent=yfmt(v)}
+  xs.forEach((x,i)=>{const lab=xtick?xtick(x):(x.endsWith('-01')?x.slice(0,4):null);if(lab){const t=el('text',{x:X(i),y:h-8,'text-anchor':'middle','font-size':10.5,fill:C.muted},svg);t.textContent=lab}});
+  series.forEach(s=>{let d='';s.values.forEach((p,i)=>{if(p.y==null)return;d+=(d?'L':'M')+X(i).toFixed(1)+','+Y(p.y).toFixed(1)});
+    el('path',{d,fill:'none',stroke:s.color,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+    const last=s.values[n-1];if(last.y!=null){el('circle',{cx:X(n-1),cy:Y(last.y),r:4,fill:s.color,stroke:'#fff','stroke-width':2},svg)}});
+  const cross=el('line',{y1:m.t,y2:h-m.b,stroke:'#9AA5B5','stroke-dasharray':'3 3',visibility:'hidden'},svg);
+  const dots=series.map(s=>el('circle',{r:4.5,fill:s.color,stroke:'#fff','stroke-width':2,visibility:'hidden'},svg));
+  const hit=el('rect',{x:m.l,y:m.t,width:w-m.l-m.r,height:h-m.t-m.b,fill:'transparent'},svg);
+  hit.addEventListener('mousemove',e=>{const r=svg.getBoundingClientRect();const px=(e.clientX-r.left)*w/r.width;let i=Math.round((px-m.l)/(w-m.l-m.r)*(n-1));i=Math.max(0,Math.min(n-1,i));
+    cross.setAttribute('x1',X(i));cross.setAttribute('x2',X(i));cross.setAttribute('visibility','visible');
+    let html=`<b>${xs[i]}</b>`;series.forEach((s,k)=>{const v=s.values[i].y;if(v!=null){dots[k].setAttribute('cx',X(i));dots[k].setAttribute('cy',Y(v));dots[k].setAttribute('visibility','visible')}
+      html+=`<div><span class="sw" style="background:${s.color}"></span>${s.name}: <b style="display:inline">${yfmt(v)}</b></div>`});
+    if(series[0].tip)html+=`<div style="color:${C.muted};margin-top:4px">${series[0].tip}</div>`;showTT(e,html)});
+  hit.addEventListener('mouseleave',()=>{cross.setAttribute('visibility','hidden');dots.forEach(d=>d.setAttribute('visibility','hidden'));hideTT()});
+}
+// Horizontal bars, one series color; optional highlight label; signed values supported.
+function barH(id,{rows,color=C.navy,vfmt=v=>fmt(v),w=600,rowH=24,lab=180,highlight=null}){
+  const host=document.getElementById(id);const h=rows.length*rowH+24;const svg=el('svg',{viewBox:`0 0 ${w} ${h}`,width:'100%',role:'img'},host);
+  const vals=rows.map(r=>r.value);const mx=Math.max(0,...vals),mn=Math.min(0,...vals);const L=lab,R=w-(mn<0?120:70);
+  const X=v=>L+(R-L)*(v-mn)/(mx-mn||1);
+  el('line',{x1:X(0),x2:X(0),y1:4,y2:h-18,stroke:'#9AA5B5'},svg);
+  rows.forEach((r,i)=>{const y=6+i*rowH;const x0=X(Math.min(0,r.value)),x1=X(Math.max(0,r.value));
+    const t=el('text',{x:L-8,y:y+rowH/2+2,'text-anchor':'end','font-size':11.5,fill:C.ink},svg);t.textContent=r.label;
+    const fill=r.color||(highlight&&r.label!==highlight?C.grey:color);
+    el('rect',{x:x0,y:y+4,width:Math.max(1,x1-x0),height:rowH-10,rx:3,fill},svg);
+    const vt=el('text',{x:r.value>=0?x1+5:X(0)+5,y:y+rowH/2+2,'text-anchor':'start','font-size':11,fill:'#44546A'},svg);vt.textContent=vfmt(r.value);
+    const hit=el('rect',{x:0,y,width:w,height:rowH,fill:'transparent'},svg);
+    hit.addEventListener('mousemove',e=>showTT(e,`<b>${r.label}</b>${r.tip||vfmt(r.value)}`));hit.addEventListener('mouseleave',hideTT)});
+}
+function table(id,cols,rows){const host=document.getElementById(id);let s='<table><thead><tr>'+cols.map(c=>`<th>${c[0]}</th>`).join('')+'</tr></thead><tbody>';
+  rows.forEach(r=>{s+='<tr>'+cols.map(c=>{const v=c[1](r);return `<td class="${c[2]||''}">${v}</td>`}).join('')+'</tr>'});host.innerHTML=s+'</tbody></table>'}
+function kpi(id,items){document.getElementById(id).innerHTML=items.map(k=>`<div class="card kpi"><div class="l">${k.l} <span class="tag ${k.tag}">${k.tn}</span></div><div class="v">${k.v}</div><div class="d">${k.d}</div><div class="cap">${k.c}</div></div>`).join('')}
+
+// ---------- pages
+const PAGES=[['p1','1 · Bazar strukturu'],['p2','2 · Regionlar'],['p3','3 · Fəaliyyət sahələri'],['p4','4 · Kart və POS trendləri'],['p5','5 · E-ticarət və e-bankçılıq'],['p6','6 · Rəqabət, naməlumlar, ssenari']];
+const nav=document.getElementById('nav');
+PAGES.forEach(([id,t],i)=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('role','tab');b.onclick=()=>show(id);b.dataset.p=id;nav.appendChild(b)});
+const drawn={};
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===id));if(!drawn[id]){DRAW[id]();drawn[id]=1}location.hash=id}
+document.addEventListener('click',e=>{if(e.target.classList.contains('tbtn')){const t=document.getElementById(e.target.dataset.t);t.style.display=t.style.display==='block'?'none':'block'}});
+
+const yo=(s,l)=>D.sme_yoy.find(r=>r.size_class===s&&r.legal_form===l);
+const ytd=c=>D.ytd.find(r=>r.metric_code===c);
+const M=D.monthly.filter(r=>r.period>='2023-01');
+const ser=(f)=>M.map(r=>({x:r.period,y:r[f]}));
+const DRAW={
+ p1(){const t=yo('total','all'),ie=yo('total','individual_entrepreneur'),sm=yo('small','all'),seg=D.segments.filter(r=>r.year===2024);
+  kpi('kpi1',[{l:'Aktiv MKOS, 2024',tag:'t-nat',tn:'Milli fakt',v:fmt(t.count_2024),d:pct(t.yoy_pct)+' 2023-ə nisbətən ('+fmt(t.yoy_abs)+')',c:'ARDSK 002.xls, Sheet1!E5'},
+   {l:'Mikro subyektlərin payı',tag:'t-der',tn:'Törəmə',v:sh(seg.find(r=>r.size_class==='micro').share_of_total),d:'410 913 / 424 437',c:'v_sme_segment_share'},
+   {l:'Fərdi sahibkarlar',tag:'t-nat',tn:'Milli fakt',v:fmt(ie.count_2024),d:pct(ie.yoy_pct)+' illik; MKOS-un '+sh(ie.count_2024/t.count_2024),c:'ARDSK 002.xls, Sheet1!G5'},
+   {l:'Kiçik subyektlər',tag:'t-nat',tn:'Milli fakt',v:fmt(sm.count_2024),d:pct(sm.yoy_pct)+' – ən sürətli artan seqment',c:'ARDSK 002.xls, Sheet1!F7'}]);
+  const pos=ytd('dom_noncash_pos_amt'), transactions=ytd('dom_noncash_pos_cnt');
+  const group=D.kapital_fee.find(r=>r.fiscal_year===2025);
+  const period=`${pos.current_year}-01–${D.latest_month}`;
+  kpi('kpiOverview',[
+   {l:'Nağdsız POS həcmi',tag:'t-nat',tn:'Milli fakt',v:fmt(pos.current_value/1000,2)+' mlrd AZN',d:period+' · '+pct(pos.yoy_pct),c:'AMB 4.5 Q · emitent tərəfi'},
+   {l:'Nağdsız POS əməliyyatları',tag:'t-nat',tn:'Milli fakt',v:fmt(transactions.current_value/1000,1)+' mln',d:period+' · '+pct(transactions.yoy_pct),c:'AMB 4.5 P · emitent tərəfi'},
+   {l:'Kart xidmətlərinin komissiya gəlirində payı',tag:'t-cons',tn:'Konsolidə fakt',v:sh(group.card_share_of_fee_income),d:'Kapital Bank Qrupu · 2025',c:'Konsolidə IFRS, s. 8 və 53'},
+   {l:'Birbank Biznes məhsul göstəriciləri',tag:'t-unk',tn:'Naməlum',v:'Məlumat tələb olunur',d:'Aktiv tacir sayı, TPV, gəlir və marja',c:'Səlahiyyətli daxili məlumat tələb olunur'}
+  ]);
+  const lab={micro:'Mikro',small:'Kiçik',medium:'Orta',total:'Cəmi'};
+  const rows=[['total','all','Cəmi MKOS'],['micro','all','Mikro'],['small','all','Kiçik'],['medium','all','Orta'],['micro','individual_entrepreneur','Mikro – fərdi sahibkar'],['micro','legal_person','Mikro – hüquqi şəxs']].map(([s,l,n])=>{const r=yo(s,l);return {label:n,value:r.yoy_pct,tip:`2023: ${fmt(r.count_2023)}<br>2024: ${fmt(r.count_2024)}<br>Δ ${fmt(r.yoy_abs)} (${pct(r.yoy_pct)})`}});
+  barH('c_yoy',{rows,vfmt:v=>pct(v),color:C.navy,lab:170});
+  barH('c_mix',{rows:seg.map(r=>({label:lab[r.size_class],value:r.share_of_total,tip:`${fmt(r.entity_count)} subyekt<br>pay ${sh(r.share_of_total,2)}`})),vfmt:v=>sh(v,1),color:C.teal,lab:90});},
+ p2(){const R=D.regions.map(r=>({...r,label:r.name_az.replace('-cəmi','').replace(' iqtisadi rayonu','').replace(' şəhəri',' ş.').replace(' Muxtar Respublikası','')}));
+  barH('c_reg',{rows:R.map(r=>({label:r.label,value:r.entity_count,tip:`${fmt(r.entity_count)} subyekt<br>ölkə payı ${sh(r.share_of_country)}<br>illik ${pct(r.yoy_pct)}<br>mikro payı ${sh(r.micro_share_in_region)}`})),color:C.navy,lab:150});
+  barH('c_regyoy',{rows:[...R].sort((a,b)=>b.yoy_pct-a.yoy_pct).map(r=>({label:r.label,value:r.yoy_pct,tip:`${fmt(r.prev_year_count||0)} → ${fmt(r.entity_count)}`})),vfmt:v=>pct(v),color:C.teal,lab:150});
+  table('t_reg',[['İqtisadi rayon',r=>r.label],['2024',r=>fmt(r.entity_count),'n'],['Pay',r=>sh(r.share_of_country),'n'],['İllik',r=>pct(r.yoy_pct),'n'],['Mikro payı',r=>sh(r.micro_share_in_region),'n']],R);},
+ p3(){const SHORT=[['Turist','Turizm və iaşə'],['Daşınmaz','Daşınmaz əmlak'],['Əhaliyə','Səhiyyə və sosial xidmət'],['Kənd','Kənd təsərrüfatı'],['Nəqliyyat','Nəqliyyat və anbar'],['Ticarət','Ticarət; nəqliyyat vasitələri təmiri'],['Sənaye','Sənaye (cəmi)']];
+  const A=D.activities.map(r=>({...r,label:(SHORT.find(([k])=>r.name_az.startsWith(k))||[0,r.name_az])[1]}));
+  barH('c_act',{rows:A.map(r=>({label:r.label,value:r.entity_count,tip:`${r.name_az}<br>${fmt(r.entity_count)} · pay ${sh(r.share_of_total)}<br>illik ${pct(r.yoy_pct)}`})),color:C.navy,lab:200});
+  barH('c_actsm',{rows:[...A].sort((a,b)=>b.small_medium_share-a.small_medium_share).map(r=>({label:r.label,value:r.small_medium_share})),vfmt:v=>sh(v),color:C.teal,lab:200});
+  table('t_act',[['Sahə',r=>r.name_az],['2024',r=>fmt(r.entity_count),'n'],['Pay',r=>sh(r.share_of_total),'n'],['İllik',r=>pct(r.yoy_pct),'n']],A);},
+ p4(){const a=ytd('dom_noncash_pos_amt'),c=ytd('dom_noncash_pos_cnt'),cc=ytd('cards_contactless');const last=D.monthly[D.monthly.length-1];
+  const mm=a.through_month;const per=`Yan–${['','Yan','Fev','Mar','Apr','May','İyn','İyl','Avq','Sen','Okt','Noy','Dek'][mm]} ${a.current_year}`;
+  kpi('kpi4',[{l:`POS nağdsız həcm, ${per}`,tag:'t-nat',tn:'Milli fakt',v:fmt(a.current_value/1000,2)+' mlrd AZN',d:pct(a.yoy_pct)+' illik (eyni dövr)',c:'AMB 4.5, sütun Q, aylıq cəm'},
+   {l:`POS nağdsız say, ${per}`,tag:'t-nat',tn:'Milli fakt',v:fmt(c.current_value/1000,0)+' mln',d:pct(c.yoy_pct)+' illik',c:'AMB 4.5, sütun P'},
+   {l:`Orta çek, ${last.period}`,tag:'t-der',tn:'Törəmə',v:fmt(last.issuing_pos_avg_ticket_azn,2)+' AZN',d:'emitent tərəfi: Q/P',c:'4.6 terminal nisbəti: '+fmt(last.terminal_avg_ticket_azn,2)+' AZN (fərqli baza)'},
+   {l:`Təmassız kartlar, ${last.period}`,tag:'t-nat',tn:'Milli fakt',v:fmt(cc.current_value/1000,2)+' mln',d:pct(cc.yoy_pct)+' illik (qalıq)',c:'AMB 4.5, sütun C, dövrün sonuna'}]);
+  lineChart('c_posamt',{series:[{name:'POS həcmi',color:C.navy,values:ser('pos_noncash_amt_mln'),tip:'mln AZN · emitent perspektivi'}],yfmt:v=>fmt(v)});
+  lineChart('c_poscnt',{series:[{name:'POS sayı',color:C.navy,values:ser('pos_noncash_cnt_k'),tip:'min əməliyyat'}],yfmt:v=>fmt(v)});
+  lineChart('c_ticket',{series:[{name:'Orta çek',color:C.teal,values:ser('issuing_pos_avg_ticket_azn'),tip:'AZN, törəmə'}],yfmt:v=>fmt(v,1)});
+  lineChart('c_contactless',{series:[{name:'Təmassız payı',color:C.teal,values:ser('contactless_share_of_pos_amt')}],yfmt:v=>sh(v,0),minZero:false});
+  table('t_pos',[['Ay',r=>r.period],['Həcm, mln AZN',r=>fmt(r.pos_noncash_amt_mln,1),'n'],['Say, min',r=>fmt(r.pos_noncash_cnt_k,0),'n'],['Orta çek',r=>fmt(r.issuing_pos_avg_ticket_azn,2),'n']],[...M].reverse());},
+ p5(){const g=ytd('ecom_goods_amt'),s=ytd('ecom_services_amt'),ie=ytd('customers_ie'),lg=ytd('customers_legal'),mb=ytd('mobile_banking_amt');
+  kpi('kpi5',[{l:'E-ticarət: xidmətlər, YTD',tag:'t-nat',tn:'Milli fakt',v:fmt(s.current_value/1000,2)+' mlrd',d:pct(s.yoy_pct)+' illik',c:'AMB 4.5, sütun Y'},
+   {l:'E-ticarət: mallar, YTD',tag:'t-nat',tn:'Milli fakt',v:fmt(g.current_value/1000,2)+' mlrd',d:pct(g.yoy_pct)+' illik',c:'AMB 4.5, sütun W'},
+   {l:'Sahibkar müştərilər (qalıq)',tag:'t-nat',tn:'Milli fakt',v:fmt(ie.current_value/1e6,2)+' mln',d:pct(ie.yoy_pct)+' illik',c:'AMB 4.7, sütun D'},
+   {l:'Mobil bankçılıq həcmi, YTD',tag:'t-nat',tn:'Milli fakt',v:fmt(mb.current_value/1000,1)+' mlrd',d:pct(mb.yoy_pct)+' illik',c:'AMB 4.7, sütun P'}]);
+  lineChart('c_ecom',{series:[{name:'Xidmətlər',color:C.navy,values:ser('ecom_services_amt_mln')},{name:'Mallar',color:C.teal,values:ser('ecom_goods_amt_mln')}],yfmt:v=>fmt(v)});
+  document.getElementById('c_ecom').insertAdjacentHTML('afterbegin',`<div class="legend"><span><span class="sw" style="background:${C.navy}"></span>Xidmətlər</span><span><span class="sw" style="background:${C.teal}"></span>Mallar</span></div>`);
+  lineChart('c_mob',{series:[{name:'Mobil bankçılıq',color:C.navy,values:ser('mobile_banking_amt_mln')}],yfmt:v=>fmt(v)});
+  lineChart('c_ie',{series:[{name:'Sahibkar müştərilər',color:C.teal,values:ser('customers_ie')}],yfmt:v=>fmt(v/1e6,2)+' mln',minZero:false});
+  lineChart('c_legal',{series:[{name:'Hüquqi şəxslər',color:C.teal,values:ser('customers_legal')}],yfmt:v=>fmt(v/1000,0)+'k',minZero:false});
+  table('t_ecom',[['Ay',r=>r.period],['Mallar',r=>fmt(r.ecom_goods_amt_mln,1),'n'],['Xidmətlər',r=>fmt(r.ecom_services_amt_mln,1),'n'],['Kartdan karta (xaric)',r=>fmt(r.card_to_card_amt_mln,1),'n']],[...M].reverse());},
+ p6(){const tag=t=>t==='fetched_page_text'?'<span class="tag t-nat">səhifə</span>':t==='manual_crosscheck_public_observation'?'<span class="tag t-man">əl ilə</span>':'<span class="tag t-unk">naməlum</span>';
+  const lab={pricing_model:'Qiymət modeli',entry_package_price:'Giriş paketi',top_package_price:'Ən yüksək standart paket',domestic_azn_transfers:'Ölkədaxili AZN köçürmələri',pos_terminal_fee:'POS terminal haqqı',mobile_pos:'Mobil POS',custom_package:'Fərdi paket',online_onboarding:'Onlayn hesab açılışı',online_loan_apr_range:'Onlayn biznes krediti FİFD',mdr_published_example:'Dərc olunmuş MDR nümunəsi'};
+  const cell=v=>!v?'<span class="tag t-unk">naməlum</span>':v;
+  table('c_matrix',[['Atribut',r=>lab[r.attribute_code]||r.attribute_label],['Birbank Biznes',r=>cell(r.birbank_biznes)],['PAŞA Bank',r=>cell(r.pasha_bank)],['ABB',r=>cell(r.abb)]],D.matrix);
+  const F=D.kapital_fee;barH('c_fee',{rows:[2024,2025].flatMap(y=>{const r=F.find(x=>x.fiscal_year===y);return [{label:`${y} – kart xidmətləri gəliri`,value:r.card_fee_income},{label:`${y} – hesablaşma gəliri`,value:r.settlement_fee_income},{label:`${y} – xalis komissiya gəliri`,value:r.net_fee_income}]}),vfmt:v=>fmt(v),color:C.navy,lab:220});
+  const S=D.scenario.months;lineChart('c_scen',{series:[{name:'Kumulyativ pul axını',color:C.purple,values:S.map(r=>({x:'M'+r.m,y:r.cum_cf})),tip:'HİPOTETİK – bank məlumatı deyil'}],yfmt:v=>fmt(v/1000,0)+'k',minZero:false,h:200,xtick:x=>['M1','M12','M24','M36'].includes(x)?x:null});
+  lineChart('c_scenop',{series:[{name:'Əməliyyat mənfəəti',color:C.purple,values:S.map(r=>({x:'M'+r.m,y:r.op_profit})),tip:'HİPOTETİK; ilk müsbət ay: M'+D.scenario.first_op_breakeven_month}],yfmt:v=>fmt(v/1000,0)+'k',minZero:false,h:170,xtick:x=>['M1','M12','M24','M36'].includes(x)?x:null});
+  const T=[...D.scenario.sensitivity].sort((a,b)=>Math.max(Math.abs(b.low),Math.abs(b.high))-Math.max(Math.abs(a.low),Math.abs(a.high)));
+  barH('c_tornado',{rows:T.flatMap(r=>[{label:r.driver+' ×1,2',value:r.high,color:C.purple},{label:r.driver+' ×0,8',value:r.low,color:'#B9A2E8'}]),vfmt:v=>(v>0?'+':'')+fmt(v/1000,0)+'k',lab:170,rowH:20});
+  table('c_src',[['Mənbə',r=>`<a href="${r.url.split(' ')[0]}">${r.source_id}</a>`],['Sinif',r=>r.fact_class],['Status',r=>r.status==='retrieved'?'yüklənib':'<span class="tag t-unk">əlçatmaz</span>'],['SHA-256',r=>r.sha256?'<code>'+r.sha256.slice(0,12)+'</code>':'–']],D.sources);}
+};
+show((location.hash||'#p1').slice(1));
+</script>
+</body>
+</html>

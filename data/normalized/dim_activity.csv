@@ -1,0 +1,17 @@
+activity_code,name_az,name_en,activity_level,parent_activity_code,source_row
+ALL,İqtisadi fəaliyyət növləri üzrə cəmi,Total for types of economic activity,total,,4
+A011,"Kənd təsərrüfatı, meşə təsərrüfatı və balıqçılıq","Agriculture, forestry and fishing",section,ALL,11
+IND,Sənaye cəmi,Industry total,section,ALL,18
+A025,Mədənçıxarma sənayesi,Mining industry,sub_branch,IND,25
+A032,Emal sənayesi,Manufacturing industry,sub_branch,IND,32
+A039,"Elektrik enerjisi, qaz və buxar istehsalı, bölüşdürülməsi və təchizatı","Electricity, gas and steam production, distribution and supply",sub_branch,IND,39
+A046,Su təchizatı; tullantıların təmizlənməsi və emalı,Water supply; waste treatment and disposal,sub_branch,IND,46
+A053,Tikinti,Construction,section,ALL,53
+A060,Ticarət; nəqliyyat vasitələrinin təmiri,Trade; repair of transport means,section,ALL,60
+A067,Nəqliyyat və anbar təsərrüfatı,Transportation and storage,section,ALL,67
+A074,Turistlərin yerləşdirilməsi və ictimai iaşə,Accommodation and food service activities,section,ALL,74
+A081,İnformasiya və rabitə,Information and communication,section,ALL,81
+A088,Daşınmaz əmlakla əlaqədar əməliyyatlar,Real estate activities,section,ALL,88
+A095,Təhsil,Education,section,ALL,95
+A102,Əhaliyə səhiyyə və sosial xidmətlərin göstərilməsi,Human health and social work,section,ALL,102
+A109,Digər sahələr,Other branches,section,ALL,109
